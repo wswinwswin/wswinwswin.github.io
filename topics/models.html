@@ -4,10 +4,10 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>模型动态智库 | wswin</title>
-<meta name="description" content="新模型发布、降价、开源：模型圈速览，选型不踩坑。wswin AI 智库「模型动态」主题聚合，共 88 篇，持续更新。" />
+<meta name="description" content="新模型发布、降价、开源：模型圈速览，选型不踩坑。wswin AI 智库「模型动态」主题聚合，共 93 篇，持续更新。" />
 <link rel="canonical" href="https://wswin.dpdns.org/topics/models.html" />
 <meta property="og:title" content="模型动态智库 | wswin" />
-<meta property="og:description" content="新模型发布、降价、开源：模型圈速览，选型不踩坑。wswin AI 智库「模型动态」主题聚合，共 88 篇，持续更新。" />
+<meta property="og:description" content="新模型发布、降价、开源：模型圈速览，选型不踩坑。wswin AI 智库「模型动态」主题聚合，共 93 篇，持续更新。" />
 <style>
 /* ============================================================
    WSWIN — dark editorial tech aesthetic
@@ -692,10 +692,101 @@ body.locked{overflow:hidden}
 </div></div>
 
 <div class="wrap"><div class="t-hero">
-<span class="n" style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--faint)">WIKI · 主题聚合 · 88 篇</span>
+<span class="n" style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--faint)">WIKI · 主题聚合 · 93 篇</span>
 <h1>模型动态</h1>
 <p>新模型发布、降价、开源：模型圈速览，选型不踩坑</p>
 </div>
+<details class="t-art">
+  <summary>
+    <article class="news-row" aria-label="阅读：「免费 Gemini 4」是假的，真的只有这两件">
+      <div class="thumb"><img src="../thumb-daily-20261129-01.jpg" alt="「免费 Gemini 4」是假的，真的只有这两件" width="700" height="440" loading="lazy" decoding="async" /></div>
+      <div>
+        <h4>「免费 Gemini 4」是假的，真的只有这两件</h4>
+        <p class="exc">11 月 27 日，X 上一条帖子火了：谷歌官方开源 gemini-api-cli，装好配个免费 Key，Muse、Codex 就能直接调 Gemini，生图生视频、配音配乐、啃长 PDF 全包，模型…</p>
+        <div class="card-meta" style="margin-top:12px"><span>2026-11-29</span></div>
+      </div>
+      <span class="arrow">→</span>
+    </article>
+  </summary>
+  <div class="t-full">
+      <p>11 月 27 日，X 上一条帖子火了：谷歌官方开源 gemini-api-cli，装好配个免费 Key，Muse、Codex 就能直接调 Gemini，生图生视频、配音配乐、啃长 PDF 全包，模型列表里 &quot;Gemini 4 全在&quot;。帖子给了三步：去 aistudio.google.com/apikey 建免费 Key，跑 install.sh/install.ps1，再用 gemini-api configure --api-key 配好。一天 10.6 万查看、1549 书签。</p>
+      <p>实测很快打了脸。@yuru_keiba3000 跑了一遍：列表里根本没有 &quot;Gemini 4&quot;，只有 3.5-flash 这类现行模型；生图免费额度一试就触顶；免费额度按 Key 算，换工具不会多给。真的只有两点：官方 CLI 能用免费 Key 跑；长文档摘要、调研这类打杂活能用。评论区 @ai_lingshu 补了个分工：生图、啃长 PDF 这些重活从主窗口剥离，主模型只管架构调度，脏活丢给 CLI，上下文干净、不易爆 Token。</p>
+      <p>我会怎么用：别冲着 &quot;免费 Gemini 4&quot; 去，这说法是假的。手头有超长 PDF 要啃、想给主模型省 Token，装它打杂可以；指望它免费生图生视频，额度一试就没。</p>
+  </div>
+</details>
+<details class="t-art">
+  <summary>
+    <article class="news-row" aria-label="阅读：同一句话，换种语言问 AI，账单能差 17 倍">
+      <div class="thumb"><img src="../thumb-daily-20261129-02.jpg" alt="同一句话，换种语言问 AI，账单能差 17 倍" width="700" height="440" loading="lazy" decoding="async" /></div>
+      <div>
+        <h4>同一句话，换种语言问 AI，账单能差 17 倍</h4>
+        <p class="exc">CLEAR 联盟 9 月 29 日发表研究，测了 200 多种语言：模型读文字前先切成 token，按 token 收费。切法对英语最友好，对别的语言就未必。&quot;People should benefi…</p>
+        <div class="card-meta" style="margin-top:12px"><span>2026-11-29</span></div>
+      </div>
+      <span class="arrow">→</span>
+    </article>
+  </summary>
+  <div class="t-full">
+      <p>CLEAR 联盟 9 月 29 日发表研究，测了 200 多种语言：模型读文字前先切成 token，按 token 收费。切法对英语最友好，对别的语言就未必。&quot;People should benefit from AI, regardless of the language they speak&quot;，GPT-5 切出来英语 13 个 token，马拉雅拉姆语 26 个，阿姆哈拉语 78 个——意思一样，差 6 倍。最贵和最便宜之间，最大能差 17 倍。</p>
+      <p>研究给各家分词器打了 A 到 F 的评级：3 倍以内是 A，超过 12 倍是 F。Meta 的 NLLB-200 拿了唯一的 A，2.7 倍；谷歌 Gemini、Gemma 一家拿了最高的 B，5.1 倍；GPT-5 和 gpt-oss 拿了 F，13.8 倍；Falcon 3 最差，17 倍。2024 年一项研究还发现，GPT-4o 的词表里塞了很多过长的中文 token，中文同样不便宜。token 越多，账单越高、回答越慢、上下文越早被挤掉。</p>
+      <p>我会怎么用：常处理中文或小语种文档，选模型时把分词效率算进去，Gemini 系比 GPT-5 省得多；提示词写英文、让模型输出英文，也能少花 token；别只看标价，自己的语言实际切出多少 token 才是真价钱。</p>
+  </div>
+</details>
+<details class="t-art">
+  <summary>
+    <article class="news-row" aria-label="阅读：不写字的 AI 模型，专门替你做判断">
+      <div class="thumb"><img src="../thumb-daily-20261129-03.jpg" alt="不写字的 AI 模型，专门替你做判断" width="700" height="440" loading="lazy" decoding="async" /></div>
+      <div>
+        <h4>不写字的 AI 模型，专门替你做判断</h4>
+        <p class="exc">11 月 27 日，Liquid AI 发布了决策模型 d1.3-ultra。决策模型不写文章、不聊天，只干一件事：给判断，还附上把握有多大。Artificial Analysis 的决策指数给它打了…</p>
+        <div class="card-meta" style="margin-top:12px"><span>2026-11-29</span></div>
+      </div>
+      <span class="arrow">→</span>
+    </article>
+  </summary>
+  <div class="t-full">
+      <p>11 月 27 日，Liquid AI 发布了决策模型 d1.3-ultra。决策模型不写文章、不聊天，只干一件事：给判断，还附上把握有多大。Artificial Analysis 的决策指数给它打了 76.4 分，27 个决策模型里排第一。</p>
+      <p>新版本加了三样本事。一是排位：给它一堆选项，它排好顺序，或者只返回前几名。二是取值：收据、图片、音频里直接读数字和日期，比如一张发票的合计金额、一段录音里提到的日期，不用先转文字。三是定位：一段音频里某句话在第几秒说的，它能返回起止时间。训练数据里加了真实扫描件、收据、表格、长报告、各地日期写法，还特意放了藏在输入里的指令，模型要把它们当数据看、而不是当命令执行。价格是每百万输入 token 0.042 美元，Liquid 控制台已经能用，OpenRouter 和 Vercel 还在等。</p>
+      <p>我会怎么用：做自动化流程的人可以把它当 &quot;分类员&quot;：发票、工单、客服对话先过它一遍，分好类、抽好关键字段，再交给大模型写东西。别拿它当聊天模型用，它一个字都不生成，判断才是它的活。</p>
+  </div>
+</details>
+<details class="t-art">
+  <summary>
+    <article class="news-row" aria-label="阅读：写代码不用一个模型从头跟到尾，谷歌让两个模型中途">
+      <div class="thumb"><img src="../thumb-daily-20261129-04.jpg" alt="写代码不用一个模型从头跟到尾，谷歌让两个模型中途换手" width="700" height="440" loading="lazy" decoding="async" /></div>
+      <div>
+        <h4>写代码不用一个模型从头跟到尾，谷歌让两个模型中途换手</h4>
+        <p class="exc">11 月 12 日谷歌发布 Gemini 4 Hydrogen，18 日又加 Neon，Antigravity 多了 Orchestrator 选项。做法直接：一个任务不再由一个模型从头做到尾，大模型…</p>
+        <div class="card-meta" style="margin-top:12px"><span>2026-11-29</span></div>
+      </div>
+      <span class="arrow">→</span>
+    </article>
+  </summary>
+  <div class="t-full">
+      <p>11 月 12 日谷歌发布 Gemini 4 Hydrogen，18 日又加 Neon，Antigravity 多了 Orchestrator 选项。做法直接：一个任务不再由一个模型从头做到尾，大模型看代码、写计划，小模型照计划动手，卡住再交回大模型。</p>
+      <p>流程分四步。规划模型（Carbon、Neon、Argon）先只读不改，摸透代码库、写计划，连 &quot;何时重新规划&quot; 都写好。Hydrogen 接手改代码、跑构建、跑测试，对计划验收。测试两连挂、接口和预期不符，控制权交回规划模型，改完再交回 Hydrogen。长任务里规划模型定时检查进度。谷歌的数：Terminal-Bench 上，Carbon 规划加 Hydrogen 执行，成功率接近单用 Carbon，快 19%、少花 24% 额度。Neon 每百万 token 输入 3 美元、输出 15 美元，Hydrogen 是 1.5 和 7.5 美元。</p>
+      <p>我会怎么用：Antigravity 里选 Orchestrator（Neon）或 Orchestrator（Carbon），长任务、几十个文件的改动再用它；Neon 档要 Pro 或 Ultra，Carbon 档只要 Ultra。短任务改两行代码，用 Hydrogen 单模型更快。</p>
+  </div>
+</details>
+<details class="t-art">
+  <summary>
+    <article class="news-row" aria-label="阅读：本地跑模型的那台&quot;发动机&quot;，三年半后终于出了 1">
+      <div class="thumb"><img src="../thumb-daily-20261129-05.jpg" alt="本地跑模型的那台&quot;发动机&quot;，三年半后终于出了 1.0" width="700" height="440" loading="lazy" decoding="async" /></div>
+      <div>
+        <h4>本地跑模型的那台&quot;发动机&quot;，三年半后终于出了 1.0</h4>
+        <p class="exc">11 月 13 日，llama.cpp 发布了 1.0.0。先说清它是什么：它不是模型，是跑模型的发动机，一套 C/C++ 写的推理引擎。你电脑上 Ollama、LM Studio 这些本地跑模型的软…</p>
+        <div class="card-meta" style="margin-top:12px"><span>2026-11-29</span></div>
+      </div>
+      <span class="arrow">→</span>
+    </article>
+  </summary>
+  <div class="t-full">
+      <p>11 月 13 日，llama.cpp 发布了 1.0.0。先说清它是什么：它不是模型，是跑模型的发动机，一套 C/C++ 写的推理引擎。你电脑上 Ollama、LM Studio 这些本地跑模型的软件，底下大多就是它在干活。项目 2023 年 3 月起步，到现在支持 150 多种模型结构，三年半才走到 1.0。</p>
+      <p>1.0 改的不是速度，是一句承诺：从此按语义化版本号走，公开接口再改出不兼容，就升大版本号。顺带清理了 35 个废弃函数，还加了 FP8 KV 缓存、语音接口这些新东西。自带服务器能按 OpenAI、Anthropic 的接口格式接请求，很多给云端模型写的软件换个地址就能连本地模型。</p>
+      <p>对普通用户，1.0 的意思很实际：你用 Ollama、LM Studio，什么都不用做，等它们跟进 1.x 就行，底层稳了，应用才敢大胆升级。自己搭 llama-server 或者写代码调它接口的人，先看迁移清单——调了那 35 个废弃函数，编译直接报错。</p>
+      <p>我会怎么用：只用 Ollama 或 LM Studio 聊天、跑本地模型，不用管这次更新；想把模型接进自己的小工具，优先看 llama.cpp 的服务器模式，免费、离线、不用按 token 交钱。</p>
+  </div>
+</details>
 <details class="t-art">
   <summary>
     <article class="news-row" aria-label="阅读：小活直接给答案：JetBrains 开源编程模型">

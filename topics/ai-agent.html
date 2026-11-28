@@ -4,10 +4,10 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>AI 智能体智库 | wswin</title>
-<meta name="description" content="Agent、Claude Code、Computer Use：让 AI 替你办事。wswin AI 智库「AI 智能体」主题聚合，共 84 篇，持续更新。" />
+<meta name="description" content="Agent、Claude Code、Computer Use：让 AI 替你办事。wswin AI 智库「AI 智能体」主题聚合，共 86 篇，持续更新。" />
 <link rel="canonical" href="https://wswin.dpdns.org/topics/ai-agent.html" />
 <meta property="og:title" content="AI 智能体智库 | wswin" />
-<meta property="og:description" content="Agent、Claude Code、Computer Use：让 AI 替你办事。wswin AI 智库「AI 智能体」主题聚合，共 84 篇，持续更新。" />
+<meta property="og:description" content="Agent、Claude Code、Computer Use：让 AI 替你办事。wswin AI 智库「AI 智能体」主题聚合，共 86 篇，持续更新。" />
 <style>
 /* ============================================================
    WSWIN — dark editorial tech aesthetic
@@ -692,10 +692,46 @@ body.locked{overflow:hidden}
 </div></div>
 
 <div class="wrap"><div class="t-hero">
-<span class="n" style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--faint)">WIKI · 主题聚合 · 84 篇</span>
+<span class="n" style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--faint)">WIKI · 主题聚合 · 86 篇</span>
 <h1>AI 智能体</h1>
 <p>Agent、Claude Code、Computer Use：让 AI 替你办事</p>
 </div>
+<details class="t-art">
+  <summary>
+    <article class="news-row" aria-label="阅读：不写字的 AI 模型，专门替你做判断">
+      <div class="thumb"><img src="../thumb-daily-20261129-03.jpg" alt="不写字的 AI 模型，专门替你做判断" width="700" height="440" loading="lazy" decoding="async" /></div>
+      <div>
+        <h4>不写字的 AI 模型，专门替你做判断</h4>
+        <p class="exc">11 月 27 日，Liquid AI 发布了决策模型 d1.3-ultra。决策模型不写文章、不聊天，只干一件事：给判断，还附上把握有多大。Artificial Analysis 的决策指数给它打了…</p>
+        <div class="card-meta" style="margin-top:12px"><span>2026-11-29</span></div>
+      </div>
+      <span class="arrow">→</span>
+    </article>
+  </summary>
+  <div class="t-full">
+      <p>11 月 27 日，Liquid AI 发布了决策模型 d1.3-ultra。决策模型不写文章、不聊天，只干一件事：给判断，还附上把握有多大。Artificial Analysis 的决策指数给它打了 76.4 分，27 个决策模型里排第一。</p>
+      <p>新版本加了三样本事。一是排位：给它一堆选项，它排好顺序，或者只返回前几名。二是取值：收据、图片、音频里直接读数字和日期，比如一张发票的合计金额、一段录音里提到的日期，不用先转文字。三是定位：一段音频里某句话在第几秒说的，它能返回起止时间。训练数据里加了真实扫描件、收据、表格、长报告、各地日期写法，还特意放了藏在输入里的指令，模型要把它们当数据看、而不是当命令执行。价格是每百万输入 token 0.042 美元，Liquid 控制台已经能用，OpenRouter 和 Vercel 还在等。</p>
+      <p>我会怎么用：做自动化流程的人可以把它当 &quot;分类员&quot;：发票、工单、客服对话先过它一遍，分好类、抽好关键字段，再交给大模型写东西。别拿它当聊天模型用，它一个字都不生成，判断才是它的活。</p>
+  </div>
+</details>
+<details class="t-art">
+  <summary>
+    <article class="news-row" aria-label="阅读：写代码不用一个模型从头跟到尾，谷歌让两个模型中途">
+      <div class="thumb"><img src="../thumb-daily-20261129-04.jpg" alt="写代码不用一个模型从头跟到尾，谷歌让两个模型中途换手" width="700" height="440" loading="lazy" decoding="async" /></div>
+      <div>
+        <h4>写代码不用一个模型从头跟到尾，谷歌让两个模型中途换手</h4>
+        <p class="exc">11 月 12 日谷歌发布 Gemini 4 Hydrogen，18 日又加 Neon，Antigravity 多了 Orchestrator 选项。做法直接：一个任务不再由一个模型从头做到尾，大模型…</p>
+        <div class="card-meta" style="margin-top:12px"><span>2026-11-29</span></div>
+      </div>
+      <span class="arrow">→</span>
+    </article>
+  </summary>
+  <div class="t-full">
+      <p>11 月 12 日谷歌发布 Gemini 4 Hydrogen，18 日又加 Neon，Antigravity 多了 Orchestrator 选项。做法直接：一个任务不再由一个模型从头做到尾，大模型看代码、写计划，小模型照计划动手，卡住再交回大模型。</p>
+      <p>流程分四步。规划模型（Carbon、Neon、Argon）先只读不改，摸透代码库、写计划，连 &quot;何时重新规划&quot; 都写好。Hydrogen 接手改代码、跑构建、跑测试，对计划验收。测试两连挂、接口和预期不符，控制权交回规划模型，改完再交回 Hydrogen。长任务里规划模型定时检查进度。谷歌的数：Terminal-Bench 上，Carbon 规划加 Hydrogen 执行，成功率接近单用 Carbon，快 19%、少花 24% 额度。Neon 每百万 token 输入 3 美元、输出 15 美元，Hydrogen 是 1.5 和 7.5 美元。</p>
+      <p>我会怎么用：Antigravity 里选 Orchestrator（Neon）或 Orchestrator（Carbon），长任务、几十个文件的改动再用它；Neon 档要 Pro 或 Ultra，Carbon 档只要 Ultra。短任务改两行代码，用 Hydrogen 单模型更快。</p>
+  </div>
+</details>
 <details class="t-art">
   <summary>
     <article class="news-row" aria-label="阅读：小活直接给答案：JetBrains 开源编程模型">

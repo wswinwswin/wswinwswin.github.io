@@ -4,10 +4,10 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>AI 硬件智库 | wswin</title>
-<meta name="description" content="AI 硬件、机器人、智能家居：摸得着的 AI。wswin AI 智库「AI 硬件」主题聚合，共 30 篇，持续更新。" />
+<meta name="description" content="AI 硬件、机器人、智能家居：摸得着的 AI。wswin AI 智库「AI 硬件」主题聚合，共 31 篇，持续更新。" />
 <link rel="canonical" href="https://wswin.dpdns.org/topics/ai-hardware.html" />
 <meta property="og:title" content="AI 硬件智库 | wswin" />
-<meta property="og:description" content="AI 硬件、机器人、智能家居：摸得着的 AI。wswin AI 智库「AI 硬件」主题聚合，共 30 篇，持续更新。" />
+<meta property="og:description" content="AI 硬件、机器人、智能家居：摸得着的 AI。wswin AI 智库「AI 硬件」主题聚合，共 31 篇，持续更新。" />
 <style>
 /* ============================================================
    WSWIN — dark editorial tech aesthetic
@@ -692,10 +692,29 @@ body.locked{overflow:hidden}
 </div></div>
 
 <div class="wrap"><div class="t-hero">
-<span class="n" style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--faint)">WIKI · 主题聚合 · 30 篇</span>
+<span class="n" style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--faint)">WIKI · 主题聚合 · 31 篇</span>
 <h1>AI 硬件</h1>
 <p>AI 硬件、机器人、智能家居：摸得着的 AI</p>
 </div>
+<details class="t-art">
+  <summary>
+    <article class="news-row" aria-label="阅读：本地跑模型的那台&quot;发动机&quot;，三年半后终于出了 1">
+      <div class="thumb"><img src="../thumb-daily-20261129-05.jpg" alt="本地跑模型的那台&quot;发动机&quot;，三年半后终于出了 1.0" width="700" height="440" loading="lazy" decoding="async" /></div>
+      <div>
+        <h4>本地跑模型的那台&quot;发动机&quot;，三年半后终于出了 1.0</h4>
+        <p class="exc">11 月 13 日，llama.cpp 发布了 1.0.0。先说清它是什么：它不是模型，是跑模型的发动机，一套 C/C++ 写的推理引擎。你电脑上 Ollama、LM Studio 这些本地跑模型的软…</p>
+        <div class="card-meta" style="margin-top:12px"><span>2026-11-29</span></div>
+      </div>
+      <span class="arrow">→</span>
+    </article>
+  </summary>
+  <div class="t-full">
+      <p>11 月 13 日，llama.cpp 发布了 1.0.0。先说清它是什么：它不是模型，是跑模型的发动机，一套 C/C++ 写的推理引擎。你电脑上 Ollama、LM Studio 这些本地跑模型的软件，底下大多就是它在干活。项目 2023 年 3 月起步，到现在支持 150 多种模型结构，三年半才走到 1.0。</p>
+      <p>1.0 改的不是速度，是一句承诺：从此按语义化版本号走，公开接口再改出不兼容，就升大版本号。顺带清理了 35 个废弃函数，还加了 FP8 KV 缓存、语音接口这些新东西。自带服务器能按 OpenAI、Anthropic 的接口格式接请求，很多给云端模型写的软件换个地址就能连本地模型。</p>
+      <p>对普通用户，1.0 的意思很实际：你用 Ollama、LM Studio，什么都不用做，等它们跟进 1.x 就行，底层稳了，应用才敢大胆升级。自己搭 llama-server 或者写代码调它接口的人，先看迁移清单——调了那 35 个废弃函数，编译直接报错。</p>
+      <p>我会怎么用：只用 Ollama 或 LM Studio 聊天、跑本地模型，不用管这次更新；想把模型接进自己的小工具，优先看 llama.cpp 的服务器模式，免费、离线、不用按 token 交钱。</p>
+  </div>
+</details>
 <details class="t-art">
   <summary>
     <article class="news-row" aria-label="阅读：商汤开源机器人视觉模型：机械臂自己决定该动手还是">
