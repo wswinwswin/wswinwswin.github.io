@@ -4,10 +4,10 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>模型动态智库 | wswin</title>
-<meta name="description" content="新模型发布、降价、开源：模型圈速览，选型不踩坑。wswin AI 智库「模型动态」主题聚合，共 93 篇，持续更新。" />
+<meta name="description" content="新模型发布、降价、开源：模型圈速览，选型不踩坑。wswin AI 智库「模型动态」主题聚合，共 96 篇，持续更新。" />
 <link rel="canonical" href="https://wswin.dpdns.org/topics/models.html" />
 <meta property="og:title" content="模型动态智库 | wswin" />
-<meta property="og:description" content="新模型发布、降价、开源：模型圈速览，选型不踩坑。wswin AI 智库「模型动态」主题聚合，共 93 篇，持续更新。" />
+<meta property="og:description" content="新模型发布、降价、开源：模型圈速览，选型不踩坑。wswin AI 智库「模型动态」主题聚合，共 96 篇，持续更新。" />
 <style>
 /* ============================================================
    WSWIN — dark editorial tech aesthetic
@@ -692,10 +692,64 @@ body.locked{overflow:hidden}
 </div></div>
 
 <div class="wrap"><div class="t-hero">
-<span class="n" style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--faint)">WIKI · 主题聚合 · 93 篇</span>
+<span class="n" style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--faint)">WIKI · 主题聚合 · 96 篇</span>
 <h1>模型动态</h1>
 <p>新模型发布、降价、开源：模型圈速览，选型不踩坑</p>
 </div>
+<details class="t-art">
+  <summary>
+    <article class="news-row" aria-label="阅读：8.1M 参数的小模型，不用显卡也能把扫描件翻成">
+      <div class="thumb"><img src="../thumb-daily-20261130-02.jpg" alt="8.1M 参数的小模型，不用显卡也能把扫描件翻成 Markdown" width="700" height="440" loading="lazy" decoding="async" /></div>
+      <div>
+        <h4>8.1M 参数的小模型，不用显卡也能把扫描件翻成 Markdown</h4>
+        <p class="exc">LlamaIndex 11 月 23 日发布 OCRia-nano-1，只有 8.1M 参数的文档解析模型，专跑 CPU。它塞进开源解析器 LiteParse：PDF 有文字层直接取，没文字的页再 O…</p>
+        <div class="card-meta" style="margin-top:12px"><span>2026-11-30</span></div>
+      </div>
+      <span class="arrow">→</span>
+    </article>
+  </summary>
+  <div class="t-full">
+      <p>LlamaIndex 11 月 23 日发布 OCRia-nano-1，只有 8.1M 参数的文档解析模型，专跑 CPU。它塞进开源解析器 LiteParse：PDF 有文字层直接取，没文字的页再 OCR，再由 LayoutNet 还原表格和版式，输出 Markdown 或 JSON。</p>
+      <p>数字很实在：ParseBench-2 它拿 59.2 分，LiteParse 配 Tesseract 只有 48.7，Indra 55.1、Marker 52.5；单核每页 426 毫秒，16 核每秒 27.8 页，速度是 Tesseract 两倍。模型 60–75MB，装法三行：pip install liteparse，lit models pull ocria-nano，lit parse scan.pdf --format markdown。三系统都能跑，浏览器也有 WebAssembly 版。</p>
+      <p>我会怎么用：扫描合同、发票、旧档案要进电脑，别一张张拍照喂大模型，本地跑 LiteParse 批量转 Markdown，又快又不花钱。提醒一句：它图表解析很弱，复杂图表页别指望一次到位。</p>
+  </div>
+</details>
+<details class="t-art">
+  <summary>
+    <article class="news-row" aria-label="阅读：Devin 的写代码模型更新了：同款模型 10 ">
+      <div class="thumb"><img src="../thumb-daily-20261130-04.jpg" alt="Devin 的写代码模型更新了：同款模型 10 倍速度，免费到 12 月 8 日" width="700" height="440" loading="lazy" decoding="async" /></div>
+      <div>
+        <h4>Devin 的写代码模型更新了：同款模型 10 倍速度，免费到 12 月 8 日</h4>
+        <p class="exc">Cognition 11 月 24 日发布 SWE-2.1，给 Devin 供血的写代码模型换代了。它跟上一代一样，用纯强化学习在月之暗面开源的 Kimi K3 上训出来。Cognition 自家榜单…</p>
+        <div class="card-meta" style="margin-top:12px"><span>2026-11-30</span></div>
+      </div>
+      <span class="arrow">→</span>
+    </article>
+  </summary>
+  <div class="t-full">
+      <p>Cognition 11 月 24 日发布 SWE-2.1，给 Devin 供血的写代码模型换代了。它跟上一代一样，用纯强化学习在月之暗面开源的 Kimi K3 上训出来。Cognition 自家榜单上，Terminal-Bench 4.1 从 SWE-2 的 24.2 翻倍到 50.0，不过仍排在 Claude Opus 5.5 的 65.8 后面。</p>
+      <p>真正的新东西是速度。SWE-2.1 Ultrafast 走 Cerebras 的芯片，约每秒 600 个 token，是标准版 60 个的 10 倍。模型越久越准，跑得快等于同样时间里能多想几轮，赶工、线上救火时这个差距很实在。模型分 Low 到 Max 五档推理力度，默认 Medium。</p>
+      <p>我会怎么用：Devin Pro、Max、Teams 用户，12 月 8 日前在 Devin Desktop 和 CLI 里免费试，拿手头真实的修 bug、重构任务跑一遍再决定续不续。Ultrafast 不免费，每百万 token 输入 5 美元、输出 25 美元，平时不用开，救火再开。</p>
+  </div>
+</details>
+<details class="t-art">
+  <summary>
+    <article class="news-row" aria-label="阅读：7080 亿参数、100 万上下文，俄罗斯大模型">
+      <div class="thumb"><img src="../thumb-daily-20261130-05.jpg" alt="7080 亿参数、100 万上下文，俄罗斯大模型 GigaChat 4 开源了" width="700" height="440" loading="lazy" decoding="async" /></div>
+      <div>
+        <h4>7080 亿参数、100 万上下文，俄罗斯大模型 GigaChat 4 开源了</h4>
+        <p class="exc">俄罗斯联邦储蓄银行 Sber 11 月 26 日在莫斯科 AI Journey 大会上发布 GigaChat 4。旗舰 708B 是个混合专家模型，总参数 7080 亿，每次只激活 410 亿，上下文…</p>
+        <div class="card-meta" style="margin-top:12px"><span>2026-11-30</span></div>
+      </div>
+      <span class="arrow">→</span>
+    </article>
+  </summary>
+  <div class="t-full">
+      <p>俄罗斯联邦储蓄银行 Sber 11 月 26 日在莫斯科 AI Journey 大会上发布 GigaChat 4。旗舰 708B 是个混合专家模型，总参数 7080 亿，每次只激活 410 亿，上下文 100 万 token，一个检查点能在极速和推理两种模式间切换。708B 用 MIT 协议，商用也行；小号 37B 只给个人非商业用。</p>
+      <p>Sber 自家榜单上，推理模式 SWE-bench Verified 80.89 分，工具调用 BFCL v4 79.55 分，都排在它对比的几个开源模型前列。但这些数全是 Sber 自己测的，还没人独立复现过，而且长程工程 DeepSWE 上它只有 35.4%，DeepSeek V4.1 Flash 是 74.34%，长任务别盲信。</p>
+      <p>我会怎么用：普通人不用下载，FP8 版要两台 8 卡 H100 才能跑起来。真正有用的是看它的路子：线性注意力加稀疏注意力混搭，100 万上下文不用全量注意力硬扛。美欧用户下载前先查合规，Sber 在制裁名单上。</p>
+  </div>
+</details>
 <details class="t-art">
   <summary>
     <article class="news-row" aria-label="阅读：「免费 Gemini 4」是假的，真的只有这两件">
