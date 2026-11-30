@@ -4,10 +4,10 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>AI 办公智库 | wswin</title>
-<meta name="description" content="文档、表格、PPT、邮件：办公提效，少加班。wswin AI 智库「AI 办公」主题聚合，共 46 篇，持续更新。" />
+<meta name="description" content="文档、表格、PPT、邮件：办公提效，少加班。wswin AI 智库「AI 办公」主题聚合，共 48 篇，持续更新。" />
 <link rel="canonical" href="https://wswin.dpdns.org/topics/ai-office.html" />
 <meta property="og:title" content="AI 办公智库 | wswin" />
-<meta property="og:description" content="文档、表格、PPT、邮件：办公提效，少加班。wswin AI 智库「AI 办公」主题聚合，共 46 篇，持续更新。" />
+<meta property="og:description" content="文档、表格、PPT、邮件：办公提效，少加班。wswin AI 智库「AI 办公」主题聚合，共 48 篇，持续更新。" />
 <style>
 /* ============================================================
    WSWIN — dark editorial tech aesthetic
@@ -692,10 +692,47 @@ body.locked{overflow:hidden}
 </div></div>
 
 <div class="wrap"><div class="t-hero">
-<span class="n" style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--faint)">WIKI · 主题聚合 · 46 篇</span>
+<span class="n" style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--faint)">WIKI · 主题聚合 · 48 篇</span>
 <h1>AI 办公</h1>
 <p>文档、表格、PPT、邮件：办公提效，少加班</p>
 </div>
+<details class="t-art">
+  <summary>
+    <article class="news-row" aria-label="阅读：亚马逊做了自己的 Word：AI 智能体直接进文">
+      <div class="thumb"><img src="../thumb-daily-20261201-02.jpg" alt="亚马逊做了自己的 Word：AI 智能体直接进文件里帮你改" width="700" height="440" loading="lazy" decoding="async" /></div>
+      <div>
+        <h4>亚马逊做了自己的 Word：AI 智能体直接进文件里帮你改</h4>
+        <p class="exc">亚马逊 11 月 30 日在 re:Invent 大会前夜发布了自己的办公三件套：Quick Docs、Quick Sheets、Quick Slides，分别对标 Word、Excel、PowerP…</p>
+        <div class="card-meta" style="margin-top:12px"><span>2026-12-01</span></div>
+      </div>
+      <span class="arrow">→</span>
+    </article>
+  </summary>
+  <div class="t-full">
+      <p>亚马逊 11 月 30 日在 re:Invent 大会前夜发布了自己的办公三件套：Quick Docs、Quick Sheets、Quick Slides，分别对标 Word、Excel、PowerPoint，全部装进 AWS Quick 里。</p>
+      <p>跟微软 Copilot、谷歌 Gemini 嵌在侧边栏不一样，亚马逊的打法是让智能体直接进文件里干活：它改的内容以修订痕迹出现，你逐条接受或拒绝；表格能接数据源自动更新数字，幻灯片能按反馈自己重排。Quick Sheets 支持 500 多个函数和数据透视表，计算引擎用 Rust 重写过，亚马逊自己财务团队的大模型也在上面跑。文件能跟 Word、Excel、PowerPoint 互相导入导出。</p>
+      <p>时间表：Quick Docs 今年 12 月进客户预览，Sheets 和 Slides 明年 1 月。费用包含在 AWS Quick 订阅里，但得先有订阅，付费团队版每月每人 20 美元起。</p>
+      <p>我会怎么用：普通人先不用急，等 12 月预览开放、有人拿真实文件实测过再说；已经在用 AWS Quick 的团队，可以拿一份月度报表试试智能体自动更新的数字准不准，准了再扩大用。</p>
+  </div>
+</details>
+<details class="t-art">
+  <summary>
+    <article class="news-row" aria-label="阅读：IBM 开源三个小模型：专治 PDF 里的图表、">
+      <div class="thumb"><img src="../thumb-daily-20261201-04.jpg" alt="IBM 开源三个小模型：专治 PDF 里的图表、表格和扫描件" width="700" height="440" loading="lazy" decoding="async" /></div>
+      <div>
+        <h4>IBM 开源三个小模型：专治 PDF 里的图表、表格和扫描件</h4>
+        <p class="exc">IBM 11 月 30 日一次开源了三个小模型，专门对付企业里最磨人的活：从文档页面上抠数据。三者分工明确：Granite Docling V2（5 亿和 20 亿两个尺寸）负责把 PDF 转成结构化…</p>
+        <div class="card-meta" style="margin-top:12px"><span>2026-12-01</span></div>
+      </div>
+      <span class="arrow">→</span>
+    </article>
+  </summary>
+  <div class="t-full">
+      <p>IBM 11 月 30 日一次开源了三个小模型，专门对付企业里最磨人的活：从文档页面上抠数据。三者分工明确：Granite Docling V2（5 亿和 20 亿两个尺寸）负责把 PDF 转成结构化文档；Granite Vision 5.0 4B 负责读图表、复杂表格和表单字段，按你给的格式输出 JSON；Granite Embedding 748M Vision R2 负责直接搜页面图片，不用先 OCR。</p>
+      <p>三个模型都挂在 Hugging Face，Apache 2.0 协议，商用免费，支持 Transformers、vLLM、mlx-vlm 和 Docling 库。IBM 自己的测试里，Vision 5.0 在图表、表格和键值提取上的准确率超过了所有参测模型，包括前沿大模型——这是 IBM 自家测试的说法，还没经过第三方验证。</p>
+      <p>我会怎么用：每周要从几十份 PDF 报表里抠数字的人，在本地搭 Docling+Vision 5.0 的组合，敏感财报不用发给第三方；先拿一份真实报表跑一遍，数一数 JSON 里的数字错了几个，准确率过关再批量上。</p>
+  </div>
+</details>
 <details class="t-art">
   <summary>
     <article class="news-row" aria-label="阅读：谷歌立规矩：AI 智能体想读 Gmail、Dri">

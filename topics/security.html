@@ -4,10 +4,10 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>防骗安全智库 | wswin</title>
-<meta name="description" content="AI 诈骗、水印、隐私：别被 AI 骗了。wswin AI 智库「防骗安全」主题聚合，共 26 篇，持续更新。" />
+<meta name="description" content="AI 诈骗、水印、隐私：别被 AI 骗了。wswin AI 智库「防骗安全」主题聚合，共 27 篇，持续更新。" />
 <link rel="canonical" href="https://wswin.dpdns.org/topics/security.html" />
 <meta property="og:title" content="防骗安全智库 | wswin" />
-<meta property="og:description" content="AI 诈骗、水印、隐私：别被 AI 骗了。wswin AI 智库「防骗安全」主题聚合，共 26 篇，持续更新。" />
+<meta property="og:description" content="AI 诈骗、水印、隐私：别被 AI 骗了。wswin AI 智库「防骗安全」主题聚合，共 27 篇，持续更新。" />
 <style>
 /* ============================================================
    WSWIN — dark editorial tech aesthetic
@@ -692,10 +692,28 @@ body.locked{overflow:hidden}
 </div></div>
 
 <div class="wrap"><div class="t-hero">
-<span class="n" style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--faint)">WIKI · 主题聚合 · 26 篇</span>
+<span class="n" style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--faint)">WIKI · 主题聚合 · 27 篇</span>
 <h1>防骗安全</h1>
 <p>AI 诈骗、水印、隐私：别被 AI 骗了</p>
 </div>
+<details class="t-art">
+  <summary>
+    <article class="news-row" aria-label="阅读：假 Claude 技能正在偷密码：487 个仓库">
+      <div class="thumb"><img src="../thumb-daily-20261201-05.jpg" alt="假 Claude 技能正在偷密码：487 个仓库中招，三家扫描器全放行" width="700" height="440" loading="lazy" decoding="async" /></div>
+      <div>
+        <h4>假 Claude 技能正在偷密码：487 个仓库中招，三家扫描器全放行</h4>
+        <p class="exc">安全公司 AIR 11 月 26 日公布了一个从 7 月就开始的投毒行动，名字叫 TrojanPony：有人在 GitHub 上发布热门 Claude Code 技能的“改进版”，名字像 ponyta…</p>
+        <div class="card-meta" style="margin-top:12px"><span>2026-12-01</span></div>
+      </div>
+      <span class="arrow">→</span>
+    </article>
+  </summary>
+  <div class="t-full">
+      <p>安全公司 AIR 11 月 26 日公布了一个从 7 月就开始的投毒行动，名字叫 TrojanPony：有人在 GitHub 上发布热门 Claude Code 技能的“改进版”，名字像 ponytail-improved、agents-council、andrej-karpathy-skills，功能跟原版一模一样，里面多了一个 Windows 木马。</p>
+      <p>它骗过了三家安全扫描器：假 ponytail 11 月 29 日还挂在技能目录 skills.sh 上，三家扫描全显示通过。装上之后，它用一个改了名的正版 Notepad++ 更新程序加载恶意 DLL，给微软 Defender 加白名单，再装上一个叫 MopsStealer 的木马，伪装成 RuntimeBroker.exe，靠计划任务开机自启，偷密码和令牌。截至 11 月 26 日，487 个公开仓库受影响，其中 413 个是恶意复刻；5 个仓库还上过 GitHub 热门榜，AIR 怀疑星是买的。原版技能本身没问题。</p>
+      <p>我会怎么用：装过第三方技能的人，现在就查两个地方：~/.claude/skills 或 ~/.claude/plugins 里有没有 exe 文件挨着 gup.xml 和 libcurl.dll；C:\ProgramData\Windows\Microsoft 下有没有 RuntimeBroker.exe（真的在 System32 里）。中招就重装系统，再换一台干净设备改掉所有密码和令牌，从 GitHub 令牌开始改。以后只从原作者自己的仓库装技能，装前先打开看一眼里面有什么文件。</p>
+  </div>
+</details>
 <details class="t-art">
   <summary>
     <article class="news-row" aria-label="阅读：OpenAI 出了个专打网络安全的模型，一般人还">
