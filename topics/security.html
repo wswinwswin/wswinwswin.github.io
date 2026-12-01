@@ -4,10 +4,10 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>防骗安全智库 | wswin</title>
-<meta name="description" content="AI 诈骗、水印、隐私：别被 AI 骗了。wswin AI 智库「防骗安全」主题聚合，共 27 篇，持续更新。" />
+<meta name="description" content="AI 诈骗、水印、隐私：别被 AI 骗了。wswin AI 智库「防骗安全」主题聚合，共 29 篇，持续更新。" />
 <link rel="canonical" href="https://wswin.dpdns.org/topics/security.html" />
 <meta property="og:title" content="防骗安全智库 | wswin" />
-<meta property="og:description" content="AI 诈骗、水印、隐私：别被 AI 骗了。wswin AI 智库「防骗安全」主题聚合，共 27 篇，持续更新。" />
+<meta property="og:description" content="AI 诈骗、水印、隐私：别被 AI 骗了。wswin AI 智库「防骗安全」主题聚合，共 29 篇，持续更新。" />
 <style>
 /* ============================================================
    WSWIN — dark editorial tech aesthetic
@@ -692,10 +692,48 @@ body.locked{overflow:hidden}
 </div></div>
 
 <div class="wrap"><div class="t-hero">
-<span class="n" style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--faint)">WIKI · 主题聚合 · 27 篇</span>
+<span class="n" style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--faint)">WIKI · 主题聚合 · 29 篇</span>
 <h1>防骗安全</h1>
 <p>AI 诈骗、水印、隐私：别被 AI 骗了</p>
 </div>
+<details class="t-art">
+  <summary>
+    <article class="news-row" aria-label="阅读：AWS Greenlight：给智能体立规矩，用">
+      <div class="thumb"><img src="../thumb-daily-20261202-03.jpg" alt="AWS Greenlight：给智能体立规矩，用数学证明它不会乱来" width="700" height="440" loading="lazy" decoding="async" /></div>
+      <div>
+        <h4>AWS Greenlight：给智能体立规矩，用数学证明它不会乱来</h4>
+        <p class="exc">AWS 12 月 1 日在 re:Invent 上发布 Greenlight 预览版，解决的是每个想用智能体的公司都头疼的问题：怎么让智能体干复杂活，又不让它闯祸。</p>
+        <div class="card-meta" style="margin-top:12px"><span>2026-12-02</span></div>
+      </div>
+      <span class="arrow">→</span>
+    </article>
+  </summary>
+  <div class="t-full">
+      <p>AWS 12 月 1 日在 re:Invent 上发布 Greenlight 预览版，解决的是每个想用智能体的公司都头疼的问题：怎么让智能体干复杂活，又不让它闯祸。</p>
+      <p>做法分两步：团队用日常语言写规则，比如“超过 200 美元的退款要审批”；Greenlight 用自动推理把它转成确定性的硬规则，智能体想开 201 美元的退款，执行引擎直接拦下。规则不在模型里，而在开源沙箱 Strands Box 里执行，智能体自己改不了。</p>
+      <p>这套东西能接 Kiro、Claude Code 和 Codex，达美航空、Salesforce、ServiceNow、埃森哲都在试。AWS 还配套推了 IAM for Agents（给每个智能体一个固定身份）和 Assurance（持续取证备查）。</p>
+      <p>个人开发者用不上 Greenlight，但思路可以直接抄：别只靠提示词管自己的智能体，把“不许动钱、不许碰客户数据”这类硬规则写进沙箱外的执行层，让它想违规也违规不了。</p>
+  </div>
+</details>
+<details class="t-art">
+  <summary>
+    <article class="news-row" aria-label="阅读：谷歌改口了：搜索记录可以留着，同时不让它拿去训 ">
+      <div class="thumb"><img src="../thumb-daily-20261202-05.jpg" alt="谷歌改口了：搜索记录可以留着，同时不让它拿去训 AI" width="700" height="440" loading="lazy" decoding="async" /></div>
+      <div>
+        <h4>谷歌改口了：搜索记录可以留着，同时不让它拿去训 AI</h4>
+        <p class="exc">谷歌 11 月 30 日在官方博客宣布，正在推出一个新设置：用户可以开着搜索服务历史，同时选择不让今后的搜索、地图和购物活动被拿去训练生成式 AI 模型。</p>
+        <div class="card-meta" style="margin-top:12px"><span>2026-12-02</span></div>
+      </div>
+      <span class="arrow">→</span>
+    </article>
+  </summary>
+  <div class="t-full">
+      <p>谷歌 11 月 30 日在官方博客宣布，正在推出一个新设置：用户可以开着搜索服务历史，同时选择不让今后的搜索、地图和购物活动被拿去训练生成式 AI 模型。</p>
+      <p>这是谷歌收回了今年 6 月的旧规矩：当时想不让谷歌拿你的搜索活动训模型，唯一办法是整个关掉搜索服务历史，等于拿自己的搜索记录做交换。消费者组织和一家律师事务所的调查跟进之后，谷歌改了口。</p>
+      <p>新开关会分几个月在全球陆续上线，打开的办法是去 myactivity.google.com/search-services/settings 找。提醒两点：它只管以后的活动，已经交出去的数据撤不回来，谷歌的保留期最长可达 4 年；它也不管已经保存的图片、音频这些媒体文件，那是另一个开关。</p>
+      <p>开关一到就打开，几秒钟的事；平时搜东西该留记录留记录，不用再二选一。</p>
+  </div>
+</details>
 <details class="t-art">
   <summary>
     <article class="news-row" aria-label="阅读：假 Claude 技能正在偷密码：487 个仓库">

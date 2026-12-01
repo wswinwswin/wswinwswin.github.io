@@ -4,10 +4,10 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>模型动态智库 | wswin</title>
-<meta name="description" content="新模型发布、降价、开源：模型圈速览，选型不踩坑。wswin AI 智库「模型动态」主题聚合，共 98 篇，持续更新。" />
+<meta name="description" content="新模型发布、降价、开源：模型圈速览，选型不踩坑。wswin AI 智库「模型动态」主题聚合，共 101 篇，持续更新。" />
 <link rel="canonical" href="https://wswin.dpdns.org/topics/models.html" />
 <meta property="og:title" content="模型动态智库 | wswin" />
-<meta property="og:description" content="新模型发布、降价、开源：模型圈速览，选型不踩坑。wswin AI 智库「模型动态」主题聚合，共 98 篇，持续更新。" />
+<meta property="og:description" content="新模型发布、降价、开源：模型圈速览，选型不踩坑。wswin AI 智库「模型动态」主题聚合，共 101 篇，持续更新。" />
 <style>
 /* ============================================================
    WSWIN — dark editorial tech aesthetic
@@ -692,10 +692,67 @@ body.locked{overflow:hidden}
 </div></div>
 
 <div class="wrap"><div class="t-hero">
-<span class="n" style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--faint)">WIKI · 主题聚合 · 98 篇</span>
+<span class="n" style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--faint)">WIKI · 主题聚合 · 101 篇</span>
 <h1>模型动态</h1>
 <p>新模型发布、降价、开源：模型圈速览，选型不踩坑</p>
 </div>
+<details class="t-art">
+  <summary>
+    <article class="news-row" aria-label="阅读：亚马逊首个开源大模型 Ergo：1.1 万亿参数">
+      <div class="thumb"><img src="../thumb-daily-20261202-01.jpg" alt="亚马逊首个开源大模型 Ergo：1.1 万亿参数，专给智能体打长工" width="700" height="440" loading="lazy" decoding="async" /></div>
+      <div>
+        <h4>亚马逊首个开源大模型 Ergo：1.1 万亿参数，专给智能体打长工</h4>
+        <p class="exc">亚马逊 12 月 1 日在 re:Invent 大会上发布 Ergo，这是它自己动手做的第一个开源权重模型：1.1 万亿参数，专门为长时间任务设计，跑智能体是它的主战场。</p>
+        <div class="card-meta" style="margin-top:12px"><span>2026-12-02</span></div>
+      </div>
+      <span class="arrow">→</span>
+    </article>
+  </summary>
+  <div class="t-full">
+      <p>亚马逊 12 月 1 日在 re:Invent 大会上发布 Ergo，这是它自己动手做的第一个开源权重模型：1.1 万亿参数，专门为长时间任务设计，跑智能体是它的主战场。</p>
+      <p>开源意味着权重可以下载，企业能在自己的机房里跑，也能用 SGLang、vLLM 这类常见工具部署，不必把提示词和数据交到别人手里。亚马逊把这叫保护“上下文排泄物”——企业最怕的，就是自己的提示词和业务数据被模型厂商拿走。</p>
+      <p>速度是 Ergo 的卖点：在 Bedrock 上配 Trainium3 芯片跑，每秒能出 400 多个 token；开涡轮模式能到每秒 2200 个 token。代价是它跟自家芯片绑得很紧，换到别家硬件上未必有这个速度。</p>
+      <p>Ergo 眼下最顺手的是写代码，也能按企业自己的长任务再训练。普通人不用急着上手，等云厂商把它包成便宜的智能体服务再试；管技术的可以先看它的权重和部署文档，算一算跑自己的智能体比调 Claude、GPT 便宜多少。</p>
+  </div>
+</details>
+<details class="t-art">
+  <summary>
+    <article class="news-row" aria-label="阅读：英伟达 Nemotron 4 发布：开源模型也要">
+      <div class="thumb"><img src="../thumb-daily-20261202-02.jpg" alt="英伟达 Nemotron 4 发布：开源模型也要跑长任务，5 倍提速先别当真" width="700" height="440" loading="lazy" decoding="async" /></div>
+      <div>
+        <h4>英伟达 Nemotron 4 发布：开源模型也要跑长任务，5 倍提速先别当真</h4>
+        <p class="exc">英伟达 12 月 1 日在华盛顿 GTC 大会上发布 Nemotron 4 开源模型家族，主打长时间运行的编程和知识型智能体，第一款 Nemotron 4 Super 定在 2027 年初上市。</p>
+        <div class="card-meta" style="margin-top:12px"><span>2026-12-02</span></div>
+      </div>
+      <span class="arrow">→</span>
+    </article>
+  </summary>
+  <div class="t-full">
+      <p>英伟达 12 月 1 日在华盛顿 GTC 大会上发布 Nemotron 4 开源模型家族，主打长时间运行的编程和知识型智能体，第一款 Nemotron 4 Super 定在 2027 年初上市。</p>
+      <p>英伟达的说法是：新架构让智能体在上下文越变越长时速度不掉，一块 GPU 能服务更多用户；Super 在编程、数学和多语言测试里吞吐量最高能达到同类模型的 5 倍。先提醒一句：模型还没发，5 倍是官方的预测数字，没有第三方实测，别当成定论。</p>
+      <p>能马上拿到手的是 Nemotron 3.5 Decision，一个 80 亿参数的“决策模型”，12 月中旬发布，专门在多智能体系统里做快速选择：分单子、挑工具、批动作。同批还有现成的 CodonFM 5B（RNA 研究）、本周上线的 Kumo Transaction（表格数据预测），机器人用的 GR00T 2 也在路上。</p>
+      <p>开发者可以先去 Hugging Face 蹲 12 月中旬的 3.5 Decision，拿它给自己的智能体当“调度员”；Super 等 2027 年初有权重和实测分数再评估。</p>
+  </div>
+</details>
+<details class="t-art">
+  <summary>
+    <article class="news-row" aria-label="阅读：Siri 答新闻开始给出来处了：苹果签下 21 ">
+      <div class="thumb"><img src="../thumb-daily-20261202-04.jpg" alt="Siri 答新闻开始给出来处了：苹果签下 21 家媒体" width="700" height="440" loading="lazy" decoding="async" /></div>
+      <div>
+        <h4>Siri 答新闻开始给出来处了：苹果签下 21 家媒体</h4>
+        <p class="exc">苹果 11 月 30 日宣布，跟一批新闻机构签了商业合作协议，让 Siri AI 回答时事问题时能用上这些媒体的实时和过往报道，答案里会附上所用报道的链接，点开就能读原文。</p>
+        <div class="card-meta" style="margin-top:12px"><span>2026-12-02</span></div>
+      </div>
+      <span class="arrow">→</span>
+    </article>
+  </summary>
+  <div class="t-full">
+      <p>苹果 11 月 30 日宣布，跟一批新闻机构签了商业合作协议，让 Siri AI 回答时事问题时能用上这些媒体的实时和过往报道，答案里会附上所用报道的链接，点开就能读原文。</p>
+      <p>首批名单有 21 家：美联社、BBC、CNN、卫报、华盛顿邮报、大西洋月刊、Axios、康泰纳仕、今日美国，以及亚利桑那共和报等地方报纸。BBC 当天也确认了合作。苹果没透露任何一家的合同金额和期限。</p>
+      <p>要注意两个短板：名单只覆盖英文和韩文，法文、日文、葡萄牙文、西班牙文一家合作媒体都没有；纽约时报、路透社、彭博也不在名单里。Siri AI 目前还在测试阶段，要 iOS 27.2 及以上系统才能用。</p>
+      <p>普通人可以这么用：问 Siri 新闻时，顺手点它给的链接核对原文，别只听它转述；中文用户先别指望它答中文时事有多准，中文合作媒体还没影。</p>
+  </div>
+</details>
 <details class="t-art">
   <summary>
     <article class="news-row" aria-label="阅读：Mistral 开源 Clipstral：12 ">
