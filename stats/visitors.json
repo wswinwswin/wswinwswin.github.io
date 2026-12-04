@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T06:58:46+08:00",
+ "updated": "2026-12-05T06:58:44+08:00",
  "latest": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "period": "过去24小时",
   "sessions": 0,
   "users": 0,
@@ -41,28 +41,9 @@
    },
    "avgScrollDepth": null
   },
-  "pageDetails": [
-   {
-    "url": "https://wswin.dpdns.org/",
-    "sessions": 0,
-    "users": 0,
-    "activeTime": 0,
-    "scrollDepth": null,
-    "deadClicks": null,
-    "rageClicks": null,
-    "errorClicks": null,
-    "quickbackClicks": null,
-    "scriptErrors": null,
-    "excessiveScroll": null
-   }
-  ]
+  "pageDetails": []
  },
  "history": [
-  {
-   "date": "2026-11-04",
-   "sessions": 1,
-   "users": 1
-  },
   {
    "date": "2026-11-05",
    "sessions": 3,
@@ -205,6 +186,11 @@
   },
   {
    "date": "2026-12-03",
+   "sessions": 0,
+   "users": 0
+  },
+  {
+   "date": "2026-12-04",
    "sessions": 0,
    "users": 0
   }
