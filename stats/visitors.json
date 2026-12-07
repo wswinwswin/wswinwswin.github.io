@@ -1,19 +1,48 @@
 {
- "updated": "2026-12-07T07:00:11+08:00",
+ "updated": "2026-12-08T06:59:34+08:00",
  "latest": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "period": "过去24小时",
-  "sessions": 0,
-  "users": 0,
-  "activeMinutes": 0,
+  "sessions": 5,
+  "users": 5,
+  "activeMinutes": 6,
   "byChannel": {},
-  "byDevice": {},
-  "byCountry": {},
+  "byDevice": {
+   "Mobile": 3,
+   "PC": 2
+  },
+  "byCountry": {
+   "United States": 2,
+   "Italy": 1,
+   "Canada": 1,
+   "Germany": 1
+  },
   "bySource": {},
-  "byBrowser": {},
-  "byOS": {},
-  "topPages": [],
-  "referrers": [],
+  "byBrowser": {
+   "MobileSafari": 3,
+   "Chrome": 2
+  },
+  "byOS": {
+   "IOS": 3,
+   "Linux": 1,
+   "Windows": 1
+  },
+  "topPages": [
+   {
+    "url": "http://wswin.dpdns.org/",
+    "visits": 3
+   },
+   {
+    "url": "https://wswin.dpdns.org/",
+    "visits": 2
+   }
+  ],
+  "referrers": [
+   {
+    "url": "l.threads.com",
+    "sessions": 3
+   }
+  ],
   "issues": {
    "deadClicks": {
     "count": 0,
@@ -39,16 +68,51 @@
     "count": 0,
     "sessionsPct": 0
    },
-   "avgScrollDepth": null
+   "avgScrollDepth": 6.8
   },
-  "pageDetails": []
+  "pageDetails": [
+   {
+    "url": "http://wswin.dpdns.org/",
+    "sessions": 3,
+    "users": 3,
+    "activeTime": 0,
+    "scrollDepth": 5,
+    "deadClicks": 0,
+    "rageClicks": 0,
+    "errorClicks": 0,
+    "quickbackClicks": 0,
+    "scriptErrors": 0,
+    "excessiveScroll": 0
+   },
+   {
+    "url": "https://wswin.dpdns.org/",
+    "sessions": 2,
+    "users": 2,
+    "activeTime": 15,
+    "scrollDepth": 9.5,
+    "deadClicks": 0,
+    "rageClicks": 0,
+    "errorClicks": 0,
+    "quickbackClicks": 0,
+    "scriptErrors": 0,
+    "excessiveScroll": 0
+   },
+   {
+    "url": "http://wswin.dpdns.org/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR_IxfIseMAMvs2jPlSkeiNgBH4upAU-9hU-HM2v92rSKiWPe7o-okpIMFUy2w_aem_jCF_kcs_O3fi4GAO2cTZ4Q",
+    "sessions": 0,
+    "users": 0,
+    "activeTime": 0,
+    "scrollDepth": null,
+    "deadClicks": null,
+    "rageClicks": null,
+    "errorClicks": null,
+    "quickbackClicks": null,
+    "scriptErrors": null,
+    "excessiveScroll": null
+   }
+  ]
  },
  "history": [
-  {
-   "date": "2026-11-07",
-   "sessions": 0,
-   "users": 0
-  },
   {
    "date": "2026-11-08",
    "sessions": 0,
@@ -193,6 +257,11 @@
    "date": "2026-12-06",
    "sessions": 0,
    "users": 0
+  },
+  {
+   "date": "2026-12-07",
+   "sessions": 5,
+   "users": 5
   }
  ]
 }
