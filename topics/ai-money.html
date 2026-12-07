@@ -4,10 +4,10 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>AI 搞钱智库 | wswin</title>
-<meta name="description" content="副业、免费额度、薅羊毛：普通人怎么用 AI 赚钱省钱。wswin AI 智库「AI 搞钱」主题聚合，共 64 篇，持续更新。" />
+<meta name="description" content="副业、免费额度、薅羊毛：普通人怎么用 AI 赚钱省钱。wswin AI 智库「AI 搞钱」主题聚合，共 65 篇，持续更新。" />
 <link rel="canonical" href="https://wswin.dpdns.org/topics/ai-money.html" />
 <meta property="og:title" content="AI 搞钱智库 | wswin" />
-<meta property="og:description" content="副业、免费额度、薅羊毛：普通人怎么用 AI 赚钱省钱。wswin AI 智库「AI 搞钱」主题聚合，共 64 篇，持续更新。" />
+<meta property="og:description" content="副业、免费额度、薅羊毛：普通人怎么用 AI 赚钱省钱。wswin AI 智库「AI 搞钱」主题聚合，共 65 篇，持续更新。" />
 <style>
 /* ============================================================
    WSWIN — dark editorial tech aesthetic
@@ -114,7 +114,7 @@ a{color:inherit;text-decoration:none}
 /* ============================================================
    HERO — bio spotlight
    ============================================================ */
-.hero{position:relative;padding:clamp(64px,9vw,120px) 0 clamp(56px,7vw,88px);overflow:hidden}
+.hero{position:relative;max-width:1020px;margin:0 auto;padding:clamp(40px,5vw,64px) clamp(20px,4vw,48px) clamp(36px,4vw,56px);overflow:hidden}
 .hero::before{
   content:"";position:absolute;inset:0;pointer-events:none;
   background-image:
@@ -127,19 +127,19 @@ a{color:inherit;text-decoration:none}
 .hero-inner{position:relative}
 .kicker{
   font-family:var(--font-mono);font-size:11px;letter-spacing:.22em;color:var(--muted);
-  display:flex;align-items:center;gap:12px;margin-bottom:30px;
+  display:flex;align-items:center;gap:12px;margin-bottom:18px;
 }
 .kicker .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
 .kicker .line{flex:1;height:1px;background:var(--line);max-width:280px}
 .hero h1{
   font-family:var(--font-serif);font-weight:900;
-  font-size:clamp(2.4rem,6.4vw,4.6rem);line-height:1.22;letter-spacing:.01em;
-  max-width:16em;margin-bottom:28px;
+  font-size:clamp(1.85rem,3.6vw,2.75rem);line-height:1.32;letter-spacing:.01em;
+  max-width:22em;margin-bottom:16px;
 }
 .hero h1 .hl{color:var(--accent)}
 .hero .lede{
-  font-size:clamp(1.02rem,1.6vw,1.2rem);color:var(--ink-2);line-height:1.9;
-  max-width:44em;margin-bottom:42px;
+  font-size:clamp(.98rem,1.3vw,1.08rem);color:var(--ink-2);line-height:1.85;
+  max-width:44em;margin-bottom:24px;
 }
 .hero .lede strong{color:var(--ink);font-weight:700}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);background:var(--surface)}
@@ -149,6 +149,22 @@ a{color:inherit;text-decoration:none}
 .stat b em{font-style:normal;color:var(--accent);font-size:.72em}
 .stat span{display:block;margin-top:10px;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.14em;color:var(--muted)}
 .hero-foot{margin-top:34px;display:flex;align-items:center;gap:18px}
+/* 首页分区与新闻区同宽居中（2026-12-07）：revamp 的 .sec 原先无容器，内容贴边 */
+.sec{max-width:var(--wrap);margin:0 auto;padding:clamp(56px,7vw,96px) clamp(20px,4vw,48px)}
+/* 封面收紧（2026-12-07）：数据三项横排小字，配图限宽居中 */
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:28px}
+.hero-stats .stat{padding:16px 10px 14px;background:var(--surface)}
+.hero-stats .stat b{font-size:clamp(1.2rem,2vw,1.55rem)}
+.hero-stats .stat span{margin-top:6px}
+.hero-media{max-width:640px;margin:36px auto 0}
+.hero-video{border-radius:14px}
+.hero-video img{aspect-ratio:2/1}
+@media(max-width:760px){
+  .hero-stats .stat{padding:12px 6px 10px}
+  .hero-stats .stat b{font-size:1.1rem}
+  .hero-stats .stat span{font-size:9.5px;letter-spacing:.08em}
+  .hero-media{margin-top:28px}
+}
 .go-link{
   display:inline-flex;align-items:center;gap:10px;
   font-family:var(--font-mono);font-size:12px;letter-spacing:.16em;color:var(--ink);
@@ -164,20 +180,6 @@ a{color:inherit;text-decoration:none}
 }
 
 /* ============================================================
-   INVITE BAND
-   ============================================================ */
-.invite{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--surface)}
-.invite-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:22px;padding-bottom:22px}
-.invite-kicker{font-family:var(--font-mono);font-size:11px;letter-spacing:.22em;color:var(--muted);display:flex;align-items:center;gap:10px;margin:0 0 10px}
-.invite-kicker .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
-.invite-msg{font-size:.98rem;color:var(--ink-2);line-height:1.8;max-width:46em;margin:0}
-.invite-msg strong{color:var(--ink);font-weight:700}
-.invite-act{display:flex;align-items:center;gap:14px;flex:none}
-.invite-code{display:inline-flex;align-items:center;gap:10px;font-family:var(--font-mono);font-size:15px;letter-spacing:.18em;color:var(--ink);background:transparent;border:1px dashed var(--accent);border-radius:2px;padding:10px 16px;cursor:pointer}
-.invite-code:hover{border-style:solid}
-.invite-copyhint{font-size:11px;letter-spacing:.12em;color:var(--muted);border-left:1px solid var(--line);padding-left:10px}
-.invite-go{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--accent-ink);font-size:13px;font-weight:700;letter-spacing:.08em;border-radius:999px;padding:11px 20px;text-decoration:none}
-@media(max-width:760px){.invite-inner{flex-direction:column;align-items:flex-start}}
 
 /* ============================================================
    SECTION FRAME
@@ -641,25 +643,67 @@ body.locked{overflow:hidden}
 .faq[open] summary::after{content:"–"}
 .faq p{color:var(--muted);font-size:.9rem;line-height:1.85;padding:0 0 16px;margin:0}
 @media(max-width:760px){.syl-grid{grid-template-columns:1fr}}
-/* ===== floating course promo video ===== */
-.promo-float{position:fixed;right:18px;bottom:18px;width:330px;max-width:calc(100vw - 36px);z-index:90;
-  background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);
-  overflow:hidden;transform:translateY(24px);opacity:0;pointer-events:none;transition:transform .5s var(--ease),opacity .5s var(--ease)}
-.promo-float.show{transform:none;opacity:1;pointer-events:auto}
-.promo-float video{display:block;width:100%;aspect-ratio:16/9;background:#000}
-.promo-body{padding:14px 16px 16px}
-.promo-kicker{font-family:var(--font-mono);font-size:10px;letter-spacing:.2em;color:var(--accent);margin:0 0 8px}
-.promo-title{font-size:1.02rem;font-weight:800;line-height:1.5;margin:0 0 6px;color:var(--ink)}
-.promo-sub{font-size:.82rem;color:var(--muted);line-height:1.7;margin:0 0 12px}
-.promo-cta{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--accent-ink);
-  font-size:13px;font-weight:700;letter-spacing:.06em;border-radius:999px;padding:10px 18px}
-.promo-close{position:absolute;top:2px;right:2px;width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;z-index:3;
-  -webkit-tap-highlight-color:transparent;touch-action:manipulation;
-  background:rgba(0,0,0,.55);color:#fff;font-size:17px;line-height:1;display:flex;align-items:center;justify-content:center}
-.promo-sound{position:absolute;top:2px;left:2px;width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;z-index:3;
-  -webkit-tap-highlight-color:transparent;touch-action:manipulation;
-  background:rgba(0,0,0,.55);color:#fff;font-size:15px;line-height:1;display:flex;align-items:center;justify-content:center}
-@media(max-width:760px){.promo-float{right:12px;bottom:12px;left:12px;width:auto}}
+
+/* ===== 2026-12-07 改版新增 ===== */
+/* 配色语义（自审记录见改版报告）：
+   #F26430 橙色：只用于付费按钮（扫码付款 / 报名），全站唯一；
+   #F5B301 / #4ADE80 / #FB7185 / #38BDF8：只用于四大课程卡片的顶线＋序号芯片，
+   一色 = 一个板块，不作他用；
+   #c9f24e 柠檬绿：全站强调色（高亮、选中、圆点），沿用旧站；
+   正文、次要文字一律 ink / muted，不用彩色。 */
+.hero-video{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#000}
+.hero-video img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.hero-video a{display:block}
+.hero-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,.62);color:#fff;font-size:15px;font-weight:700;padding:10px 18px;border-radius:999px;white-space:nowrap}
+.hero-video a:hover .hero-play{background:#F26430}
+.hero-cap{position:absolute;left:12px;bottom:10px;background:rgba(0,0,0,.62);color:#fff;font-size:13px;padding:5px 10px;border-radius:999px}
+.hero-note{margin-top:10px;color:var(--muted);font-size:13.5px}
+.hero-cta-row{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap;align-items:center}
+.pay-btn{display:inline-flex;align-items:center;gap:6px;background:#F26430;color:#fff;border:1px solid #F26430;border-radius:999px;padding:12px 24px;font-weight:700;font-size:16px;line-height:1}
+.pay-btn:hover{color:#fff;background:#d9541f;border-color:#d9541f}
+.pay-btn,.course-card,.line-card{transition:transform .25s ease,box-shadow .25s ease,background-color .25s ease,border-color .25s ease}
+.course-card:hover,.line-card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,0,0,.28)}
+.course-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:26px}
+.course-card{border:1px solid var(--line);border-radius:18px;background:var(--card);padding:24px 22px;border-top:3px solid var(--sc);display:flex;flex-direction:column}
+.sc-chip{display:inline-flex;width:34px;height:34px;border-radius:10px;background:var(--sc);color:#10130a;font-weight:800;align-items:center;justify-content:center;font-size:15px}
+.course-card h3{font-size:26px;margin:14px 0 6px}
+.sc-lede{color:var(--muted);font-size:15.5px;line-height:1.7}
+.sc-free{margin:14px 0 0;padding:0;list-style:none}
+.sc-free li{padding:8px 0 8px 22px;position:relative;border-top:1px dashed var(--line);font-size:15px;line-height:1.65}
+.sc-free li:before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+.sc-free li b{color:var(--ink)}
+.sc-foot{margin-top:auto;padding-top:18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.sc-price{font-size:26px;font-weight:800}
+.sc-price small{font-size:13px;color:var(--muted);font-weight:400}
+.ink-link{color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:1px}
+.line-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.line-card{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card)}
+.line-card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.line-art{width:100%;aspect-ratio:16/9;background:#F5E6D0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.line-art-char{font-family:Georgia,"Songti SC","SimSun",serif;font-size:92px;line-height:1;color:#191c12}
+.line-art small{font-size:13px;letter-spacing:.2em;color:#6b6f60}
+.line-body{padding:18px 20px 20px}
+.line-body h3{font-size:21px;margin:0 0 6px}
+.line-body p{color:var(--muted);font-size:14.5px;line-height:1.7;margin:0 0 14px}
+.line-tag{display:inline-block;font-size:12.5px;font-weight:700;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 10px;margin-bottom:12px}
+.shp-wrap{display:flex;gap:28px;align-items:flex-start;flex-wrap:wrap;margin-top:26px}
+.shp-video{flex:0 0 280px}
+.shp-video video{width:100%;border-radius:18px;border:1px solid var(--line);display:block;aspect-ratio:9/16;object-fit:cover;background:#000}
+.shp-text{flex:1 1 320px}
+.shp-text h3{font-size:22px;margin:0 0 10px}
+.shp-text p{color:var(--muted);font-size:15.5px;line-height:1.8;margin:0 0 12px}
+.shp-qr{flex:0 0 230px;border:1px solid var(--line);border-radius:18px;background:var(--card);padding:20px;text-align:center}
+.shp-qr img{width:190px;height:190px;border-radius:12px;display:block;margin:0 auto 12px}
+.shp-qr b{display:block;font-size:15px}
+.shp-qr span{color:var(--muted);font-size:13px}
+@media (max-width:760px){
+  .course-grid{grid-template-columns:1fr}
+  .line-grid{grid-template-columns:1fr}
+  .shp-wrap{flex-direction:column}
+  .shp-video{flex:none;width:100%;max-width:300px}
+  .shp-qr{flex:none;width:100%}
+}
+
 
 /* topics extra */
 .t-topbar{display:flex;align-items:center;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
@@ -692,10 +736,26 @@ body.locked{overflow:hidden}
 </div></div>
 
 <div class="wrap"><div class="t-hero">
-<span class="n" style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--faint)">WIKI · 主题聚合 · 64 篇</span>
+<span class="n" style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--faint)">WIKI · 主题聚合 · 65 篇</span>
 <h1>AI 搞钱</h1>
 <p>副业、免费额度、薅羊毛：普通人怎么用 AI 赚钱省钱</p>
 </div>
+<details class="t-art">
+  <summary>
+    <article class="news-row" aria-label="阅读：ChatGPT付费用户注意：聊天和编程共用一个额">
+      <div class="thumb"><img src="../thumb-daily-20261208-04.jpg" alt="ChatGPT付费用户注意：聊天和编程共用一个额度了" width="700" height="440" loading="lazy" decoding="async" /></div>
+      <div>
+        <h4>ChatGPT付费用户注意：聊天和编程共用一个额度了</h4>
+        <p class="exc">OpenAI 12月开始把 ChatGPT 的聊天和 Work 模式并到一个对话里，Plus、Pro 和商业版用户的用量额度也改成 ChatGPT 和 Codex 共用一份。额度按 token 算，用…</p>
+        <div class="card-meta" style="margin-top:12px"><span>2026-12-08</span></div>
+      </div>
+      <span class="arrow">→</span>
+    </article>
+  </summary>
+  <div class="t-full">
+      <p>OpenAI 12月开始把 ChatGPT 的聊天和 Work 模式并到一个对话里，Plus、Pro 和商业版用户的用量额度也改成 ChatGPT 和 Codex 共用一份。额度按 token 算，用什么模型、提示词多复杂都会影响消耗，推理、联网调研、写代码这类重活烧得最快。已经有 Plus 用户在12月6日、7日反映，新额度比以前分开算的时候耗得快，做图做到一半会弹出额度用完的提示。额度用完有三条路：等到重置时间自动恢复、升到更高的套餐、或者给部分功能买额外点数。OpenAI 说 Instant Chat 不受影响。普通人怎么用：付费用户这个月先别把重活堆在同一天，长推理和大批量生图分开几天做；动手前看一眼用量页面，心里有个数；只用聊天问问题的人基本不受影响，该怎么用还怎么用。</p>
+  </div>
+</details>
 <details class="t-art">
   <summary>
     <article class="news-row" aria-label="阅读：YouTube 下手了：纯 AI 做的歌，分不到">
