@@ -655,7 +655,10 @@ body.locked{overflow:hidden}
    #c9f24e 柠檬绿：全站强调色（高亮、选中、圆点），沿用旧站；
    正文、次要文字一律 ink / muted，不用彩色。 */
 .hero-video{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#000}
-.hero-video video{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.hero-video img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.hero-video a{display:block}
+.hero-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,.62);color:#fff;font-size:15px;font-weight:700;padding:10px 18px;border-radius:999px;white-space:nowrap}
+.hero-video a:hover .hero-play{background:#F26430}
 .hero-cap{position:absolute;left:12px;bottom:10px;background:rgba(0,0,0,.62);color:#fff;font-size:13px;padding:5px 10px;border-radius:999px}
 .hero-note{margin-top:10px;color:var(--muted);font-size:13.5px}
 .hero-cta-row{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap;align-items:center}
@@ -679,6 +682,9 @@ body.locked{overflow:hidden}
 .line-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
 .line-card{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card)}
 .line-card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.line-art{width:100%;aspect-ratio:16/9;background:#F5E6D0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.line-art-char{font-family:Georgia,"Songti SC","SimSun",serif;font-size:92px;line-height:1;color:#191c12}
+.line-art small{font-size:13px;letter-spacing:.2em;color:#6b6f60}
 .line-body{padding:18px 20px 20px}
 .line-body h3{font-size:21px;margin:0 0 6px}
 .line-body p{color:var(--muted);font-size:14.5px;line-height:1.7;margin:0 0 14px}
@@ -770,10 +776,13 @@ body.locked{overflow:hidden}
   </div>
   <div class="hero-media">
     <div class="hero-video">
-      <video src="videos/shanju-loop.mp4" poster="videos/shanju-poster.jpg" autoplay muted loop playsinline></video>
-      <span class="hero-cap">《山居秋暝》· 水彩 AI 视频</span>
+      <a href="https://www.bilibili.com/video/BV1oKCVzdEVS" target="_blank" rel="noopener" aria-label="看《山居秋暝》完整版">
+        <img src="img-07.jpg" alt="AI 视频插画：提示词变成成片">
+        <span class="hero-play">▶ 播放完整版</span>
+      </a>
+      <span class="hero-cap">AI 视频 · 提示词 → 成片</span>
     </div>
-    <p class="hero-note">完整版 44 秒在 B 站：<a href="https://www.bilibili.com/video/BV1oKCVzdEVS" target="_blank" rel="noopener">点这里看 ↗</a></p>
+    <p class="hero-note">《山居秋暝》完整版 44 秒在 B 站：<a href="https://www.bilibili.com/video/BV1oKCVzdEVS" target="_blank" rel="noopener">点这里看 ↗</a></p>
   </div>
 </section>
 
@@ -859,7 +868,7 @@ body.locked{overflow:hidden}
   </div>
   <div class="line-grid">
     <article class="line-card">
-      <img src="img-07.jpg" alt="B站 AI 内容：AI 生成视频">
+      <img src="img-20.jpg" alt="B站 AI 内容：AI 讲稿插画">
       <div class="line-body">
         <span class="line-tag">B 站 · wswin007</span>
         <h3>讲 AI</h3>
@@ -868,7 +877,7 @@ body.locked{overflow:hidden}
       </div>
     </article>
     <article class="line-card">
-      <img src="img-kuaishou.jpg" alt="快手养生故事《四气调神大论》">
+      <img src="img-12.jpg" alt="快手养生故事 · 生活插画">
       <div class="line-body">
         <span class="line-tag">快手 · 老来乐健康养生</span>
         <h3>讲养生故事</h3>
@@ -877,7 +886,10 @@ body.locked{overflow:hidden}
       </div>
     </article>
     <article class="line-card">
-      <img src="img-qiantang.jpg" alt="YouTube 古诗《钱塘湖春行》水彩">
+      <div class="line-art" aria-label="YouTube 古诗：水彩加朗读">
+        <span class="line-art-char">诗</span>
+        <small>水彩 · 朗读 · 英文字幕</small>
+      </div>
       <div class="line-body">
         <span class="line-tag">YouTube · 古诗</span>
         <h3>讲古诗</h3>
@@ -896,13 +908,11 @@ body.locked{overflow:hidden}
     </div>
   </div>
   <div class="shp-wrap">
-    <div class="shp-video">
-      <video src="videos/zaoan-huaxin.mp4" poster="videos/zaoan-poster.jpg" controls playsinline></video>
-    </div>
     <div class="shp-text">
       <h3>早安视频系列</h3>
       <p>一条城市苏醒、一条花卉大自然，都是 10 秒以内的清晨画面。画面里必须是升起来的光——日出、晨光、晨雾、露珠；落日、黄昏、夜景一律不进这条线。</p>
       <p>样片：花信子的一天，清晨花园。</p>
+      <p>扫码关注视频号「威圣汶铖」，查看全部作品。</p>
     </div>
     <div class="shp-qr">
       <img src="qr-shipinhao.jpg" alt="视频号 威圣汶铖 二维码">
