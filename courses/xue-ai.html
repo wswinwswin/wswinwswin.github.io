@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>如何学 AI · wswin</title>
+<meta name="description" content="从第一个 AI 工具开始：提问的姿势、每天 10 分钟的习惯、避坑三件套。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="c-head">
+  <a class="c-back" href="../index.html">← wswin 首页</a>
+  <button class="c-theme" id="themeBtn" type="button">切换浅色</button>
+</header>
+<main class="c-main" style="--sc:#4ADE80">
+  <span class="c-chip">02</span>
+  <h1>如何学 AI</h1>
+  <p class="c-lede">从第一个 AI 工具开始：提问的姿势、每天 10 分钟的习惯、避坑三件套。前半免费，先看再决定。</p>
+  <p class="c-price">¥39.9 <small>/ 全套 · 前半免费</small></p>
+  <p class="c-meta">适合谁：刚接触 AI 的人：学生、上班族、做生意的老板　·　包含：8 课付费内容＋课件＋微信答疑</p>
+  <section class="c-free">
+    <h2>免费部分</h2>
+    <div class="c-step">
+      <h3>第 1 步：装好第一个 AI 工具</h3>
+      <p>ChatGPT、Claude、DeepSeek 任选其一，别贪多，先用熟一个。</p>
+    </div>
+    <div class="c-step">
+      <h3>第 2 步：提问的正确姿势</h3>
+      <p>背景＋目标＋格式＋一个例子，四样给齐，答案直接能用。问得越具体，答得越靠谱。</p>
+    </div>
+    <div class="c-step">
+      <h3>第 3 步：每天 10 分钟的习惯</h3>
+      <p>固定一个场景：写朋友圈、查菜谱、做计划。每天用一次，一周就顺手了。</p>
+    </div>
+    <div class="c-step">
+      <h3>第 4 步：让 AI 帮你做一张图、写一段文案</h3>
+      <p>亲手跑一次，比看十篇教程管用。做完发给朋友看看，能用就是学会了。</p>
+    </div>
+    <div class="c-step">
+      <h3>第 5 步：避坑三件套</h3>
+      <p>幻觉要核实——数字、日期、人名别照抄；隐私别乱传——身份证、密码、合同别贴进去；付费别急着充——免费额度先用完。</p>
+    </div>
+  </section>
+  <section class="c-pay" id="pay">
+    <h2>付费部分 · ¥39.9</h2>
+    <p class="c-pay-sub">下面 8 课是付费内容，扫码付款后加微信开通。</p>
+    <ol class="c-locked">
+      <li><span class="lock-tag">付费</span><b>第 1 课</b>　提示词进阶</li>
+      <li><span class="lock-tag">付费</span><b>第 2 课</b>　AI 写作</li>
+      <li><span class="lock-tag">付费</span><b>第 3 课</b>　AI 做图</li>
+      <li><span class="lock-tag">付费</span><b>第 4 课</b>　AI 做短视频</li>
+      <li><span class="lock-tag">付费</span><b>第 5 课</b>　AI 办公：表格、文档、会议纪要</li>
+      <li><span class="lock-tag">付费</span><b>第 6 课</b>　Agent 入门：让 AI 自己跑流程</li>
+      <li><span class="lock-tag">付费</span><b>第 7 课</b>　避坑指南：幻觉、版权、隐私</li>
+      <li><span class="lock-tag">付费</span><b>第 8 课</b>　用 AI 搞钱的 3 条路</li>
+    </ol>
+    <div class="c-qr">
+      <img src="../img-14.jpg" alt="微信付款二维码">
+      <b>扫码付款 ¥39.9</b>
+      <span>付款后加微信，发付款截图开通</span><br>
+      <a class="c-pay-btn" href="../index.html#enroll">去首页报名 →</a>
+    </div>
+    <p class="c-note">已有会员码？<a href="../member.html">去会员专区 →</a></p>
+  </section>
+</main>
+<footer class="c-foot"><a href="../index.html">← 回首页</a> · wswin · AI 视频网站</footer>
+<script>
+(function(){var k="wswin-theme",b=document.getElementById("themeBtn");
+function apply(t){document.documentElement.setAttribute("data-theme",t);b.textContent=t==="light"?"切换深色":"切换浅色";}
+var s=null;try{s=localStorage.getItem(k);}catch(e){}
+apply(s||"dark");
+b.addEventListener("click",function(){var t=document.documentElement.getAttribute("data-theme")==="light"?"dark":"light";apply(t);try{localStorage.setItem(k,t);}catch(e){}});})();
+</script>
+</body>
+</html>

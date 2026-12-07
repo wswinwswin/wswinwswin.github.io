@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>如何建网站 · wswin</title>
+<meta name="description" content="从零搭一个自己的网站：不用写代码也能上线，域名、托管、发布一次讲清。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="c-head">
+  <a class="c-back" href="../index.html">← wswin 首页</a>
+  <button class="c-theme" id="themeBtn" type="button">切换浅色</button>
+</header>
+<main class="c-main" style="--sc:#F5B301">
+  <span class="c-chip">01</span>
+  <h1>如何建网站</h1>
+  <p class="c-lede">从零搭一个自己的网站：不用写代码也能上线，域名、托管、发布一次讲清。前半免费，先看再决定。</p>
+  <p class="c-price">¥39.9 <small>/ 全套 · 前半免费</small></p>
+  <p class="c-meta">适合谁：想有自己网站的人：卖课、展示作品、写文章都用得上　·　包含：8 课付费内容＋课件＋微信答疑</p>
+  <section class="c-free">
+    <h2>免费部分</h2>
+    <div class="c-step">
+      <h3>第 1 步：先想清楚网站是给谁看的</h3>
+      <p>展示作品、卖课、还是写文章——定位不定，页面怎么做都别扭。先写一句话：这个网站是给谁看的、看了之后干什么。</p>
+    </div>
+    <div class="c-step">
+      <h3>第 2 步：起名字、定域名</h3>
+      <p>名字要短、好记、能念出来。域名一年十几美元，国内注册要实名；也可以先用免费的 xxx.github.io，不花钱先跑起来。</p>
+    </div>
+    <div class="c-step">
+      <h3>第 3 步：选托管：GitHub Pages，0 元</h3>
+      <p>建一个仓库 → 把 index.html 传上去 → 打开 Pages 开关 → 得到 https://用户名.github.io，全球都能打开。</p>
+    </div>
+    <div class="c-step">
+      <h3>第 4 步：写第一个页面</h3>
+      <p>一个 HTML 文件就够了：标题、一段话、一张图。先让它能在浏览器里打开，再谈好看。</p>
+    </div>
+    <div class="c-step">
+      <h3>第 5 步：发布上线、手机上检查</h3>
+      <p>用手机打开、平板打开：字够不够大、图有没有变形、按钮点不点得到。手机上看着舒服，才算上线。</p>
+    </div>
+    <div class="c-step">
+      <h3>第 6 步：绑定自己的域名</h3>
+      <p>在域名商那里加一条 CNAME 指向 xxx.github.io，仓库里放一个 CNAME 文件，完事。</p>
+    </div>
+  </section>
+  <section class="c-pay" id="pay">
+    <h2>付费部分 · ¥39.9</h2>
+    <p class="c-pay-sub">下面 8 课是付费内容，扫码付款后加微信开通。</p>
+    <ol class="c-locked">
+      <li><span class="lock-tag">付费</span><b>第 1 课</b>　选模板与改版</li>
+      <li><span class="lock-tag">付费</span><b>第 2 课</b>　页面结构与导航</li>
+      <li><span class="lock-tag">付费</span><b>第 3 课</b>　SEO 入门：让搜索引擎找到你</li>
+      <li><span class="lock-tag">付费</span><b>第 4 课</b>　统计：每天多少人看、看了什么</li>
+      <li><span class="lock-tag">付费</span><b>第 5 课</b>　表单与留言</li>
+      <li><span class="lock-tag">付费</span><b>第 6 课</b>　支付接入：扫码收款</li>
+      <li><span class="lock-tag">付费</span><b>第 7 课</b>　内容更新流水线：每天一篇不重样</li>
+      <li><span class="lock-tag">付费</span><b>第 8 课</b>　从 0 到 100 个访客：多平台引流到网站</li>
+    </ol>
+    <div class="c-qr">
+      <img src="../img-14.jpg" alt="微信付款二维码">
+      <b>扫码付款 ¥39.9</b>
+      <span>付款后加微信，发付款截图开通</span><br>
+      <a class="c-pay-btn" href="../index.html#enroll">去首页报名 →</a>
+    </div>
+    <p class="c-note">已有会员码？<a href="../member.html">去会员专区 →</a></p>
+  </section>
+</main>
+<footer class="c-foot"><a href="../index.html">← 回首页</a> · wswin · AI 视频网站</footer>
+<script>
+(function(){var k="wswin-theme",b=document.getElementById("themeBtn");
+function apply(t){document.documentElement.setAttribute("data-theme",t);b.textContent=t==="light"?"切换深色":"切换浅色";}
+var s=null;try{s=localStorage.getItem(k);}catch(e){}
+apply(s||"dark");
+b.addEventListener("click",function(){var t=document.documentElement.getAttribute("data-theme")==="light"?"dark":"light";apply(t);try{localStorage.setItem(k,t);}catch(e){}});})();
+</script>
+</body>
+</html>

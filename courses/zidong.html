@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>自动系统 · wswin</title>
+<meta name="description" content="无人值守：人不在场，事照样办。睡觉时系统也在干活，24 小时不打烊。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="c-head">
+  <a class="c-back" href="../index.html">← wswin 首页</a>
+  <button class="c-theme" id="themeBtn" type="button">切换浅色</button>
+</header>
+<main class="c-main" style="--sc:#38BDF8">
+  <span class="c-chip">04</span>
+  <h1>自动系统</h1>
+  <p class="c-lede">无人值守：人不在场，事照样办。睡觉时系统也在干活，24 小时不打烊。前半免费，先看再决定。</p>
+  <p class="c-price">¥39.9 <small>/ 全套 · 前半免费</small></p>
+  <p class="c-meta">适合谁：每天被重复劳动占着时间的人：发文、整理、汇总、提醒　·　包含：8 课付费内容＋课件＋微信答疑</p>
+  <section class="c-free">
+    <h2>免费部分</h2>
+    <div class="c-step">
+      <h3>什么是自动系统</h3>
+      <p>触发器＋动作＋定时。人不用在场，事照样办：到点发文、到点整理、到点提醒。</p>
+    </div>
+    <div class="c-step">
+      <h3>好处一：睡觉时也在干活</h3>
+      <p>夜里 4 点，系统自己发文、自己整理，你在睡觉。早上起来，活已经干完了。</p>
+    </div>
+    <div class="c-step">
+      <h3>好处二：24 小时不打烊</h3>
+      <p>不请假、不出错、不遗漏。重复的事一次搭好、终身复用，越用越省时间。</p>
+    </div>
+    <div class="c-step">
+      <h3>好处三：人只做决策</h3>
+      <p>执行交给系统，你只管拍板。时间省下来干真正要人做的事。</p>
+    </div>
+    <div class="c-step">
+      <h3>第 1 步：挑一件每天重复的活</h3>
+      <p>定时发文、整理文件、汇总信息——越重复越值得自动化，先挑最烦的那一件。</p>
+    </div>
+    <div class="c-step">
+      <h3>第 2 步：画出流程</h3>
+      <p>触发条件 → 执行动作 → 通知你，三步写在纸上。流程画清楚了，搭建就是照着做。</p>
+    </div>
+    <div class="c-step">
+      <h3>第 3 步：搭第一个自动任务</h3>
+      <p>以每天定时推送为例：定时任务、快捷指令、cron，三选一。先跑起来一个，再谈优化。</p>
+    </div>
+    <div class="c-step">
+      <h3>第 4 步：验收</h3>
+      <p>跑三天，看日志、看结果。成了，再接第二个；不成，改触发条件再跑。</p>
+    </div>
+  </section>
+  <section class="c-pay" id="pay">
+    <h2>付费部分 · ¥39.9</h2>
+    <p class="c-pay-sub">下面 8 课是付费内容，扫码付款后加微信开通。</p>
+    <ol class="c-locked">
+      <li><span class="lock-tag">付费</span><b>第 1 课</b>　定时任务体系</li>
+      <li><span class="lock-tag">付费</span><b>第 2 课</b>　内容自动发布</li>
+      <li><span class="lock-tag">付费</span><b>第 3 课</b>　多平台同步</li>
+      <li><span class="lock-tag">付费</span><b>第 4 课</b>　自动获客</li>
+      <li><span class="lock-tag">付费</span><b>第 5 课</b>　数据自动汇总</li>
+      <li><span class="lock-tag">付费</span><b>第 6 课</b>　异常自动报警</li>
+      <li><span class="lock-tag">付费</span><b>第 7 课</b>　Agent 调度</li>
+      <li><span class="lock-tag">付费</span><b>第 8 课</b>　多系统串联</li>
+    </ol>
+    <div class="c-qr">
+      <img src="../img-14.jpg" alt="微信付款二维码">
+      <b>扫码付款 ¥39.9</b>
+      <span>付款后加微信，发付款截图开通</span><br>
+      <a class="c-pay-btn" href="../index.html#enroll">去首页报名 →</a>
+    </div>
+    <p class="c-note">已有会员码？<a href="../member.html">去会员专区 →</a></p>
+  </section>
+</main>
+<footer class="c-foot"><a href="../index.html">← 回首页</a> · wswin · AI 视频网站</footer>
+<script>
+(function(){var k="wswin-theme",b=document.getElementById("themeBtn");
+function apply(t){document.documentElement.setAttribute("data-theme",t);b.textContent=t==="light"?"切换深色":"切换浅色";}
+var s=null;try{s=localStorage.getItem(k);}catch(e){}
+apply(s||"dark");
+b.addEventListener("click",function(){var t=document.documentElement.getAttribute("data-theme")==="light"?"dark":"light";apply(t);try{localStorage.setItem(k,t);}catch(e){}});})();
+</script>
+</body>
+</html>

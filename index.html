@@ -4,11 +4,11 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="wswin 的个人网站：AI 教学、短视频教程、AI 资讯与直播。资讯与教程全免费，付费课程正式开售。" />
+<meta name="description" content="wswin 的 AI 视频网站：AI 视频、AI 教学、AI 资讯。四大付费板块前半免费、后半收费，扫码付款。"> />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="wswin" />
 <meta property="og:title" content="wswin · AI 教学 / 短视频 / AI 资讯" />
-<meta property="og:description" content="AI 教学、短视频教程、AI 资讯与直播。资讯与教程全免费，付费课程正式开售。" />
+<meta property="og:description" content="AI 视频、AI 教学、AI 资讯。资讯与教程全免费，付费课程正式开售。" />
 <meta property="og:url" content="https://wswinwswin.github.io/" />
 <meta property="og:image" content="https://wswinwswin.github.io/og-image.png" />
 <meta property="og:image:width" content="1200" />
@@ -26,7 +26,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default" />
 <meta name="apple-mobile-web-app-title" content="wswin" />
 <!-- 访问统计代码位：把 Cloudflare Web Analytics / 百度统计的 JS 代码粘贴到这一行下面 -->
-<title>wswin ｜ AI 教学 × 短视频 × AI 资讯</title>
+<title>wswin · AI 视频网站</title>
 <style>
 /* ============================================================
    WSWIN — dark editorial tech aesthetic
@@ -183,20 +183,6 @@ a{color:inherit;text-decoration:none}
 }
 
 /* ============================================================
-   INVITE BAND
-   ============================================================ */
-.invite{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--surface)}
-.invite-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:22px;padding-bottom:22px}
-.invite-kicker{font-family:var(--font-mono);font-size:11px;letter-spacing:.22em;color:var(--muted);display:flex;align-items:center;gap:10px;margin:0 0 10px}
-.invite-kicker .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
-.invite-msg{font-size:.98rem;color:var(--ink-2);line-height:1.8;max-width:46em;margin:0}
-.invite-msg strong{color:var(--ink);font-weight:700}
-.invite-act{display:flex;align-items:center;gap:14px;flex:none}
-.invite-code{display:inline-flex;align-items:center;gap:10px;font-family:var(--font-mono);font-size:15px;letter-spacing:.18em;color:var(--ink);background:transparent;border:1px dashed var(--accent);border-radius:2px;padding:10px 16px;cursor:pointer}
-.invite-code:hover{border-style:solid}
-.invite-copyhint{font-size:11px;letter-spacing:.12em;color:var(--muted);border-left:1px solid var(--line);padding-left:10px}
-.invite-go{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--accent-ink);font-size:13px;font-weight:700;letter-spacing:.08em;border-radius:999px;padding:11px 20px;text-decoration:none}
-@media(max-width:760px){.invite-inner{flex-direction:column;align-items:flex-start}}
 
 /* ============================================================
    SECTION FRAME
@@ -660,25 +646,61 @@ body.locked{overflow:hidden}
 .faq[open] summary::after{content:"–"}
 .faq p{color:var(--muted);font-size:.9rem;line-height:1.85;padding:0 0 16px;margin:0}
 @media(max-width:760px){.syl-grid{grid-template-columns:1fr}}
-/* ===== floating course promo video ===== */
-.promo-float{position:fixed;right:18px;bottom:18px;width:330px;max-width:calc(100vw - 36px);z-index:90;
-  background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);
-  overflow:hidden;transform:translateY(24px);opacity:0;pointer-events:none;transition:transform .5s var(--ease),opacity .5s var(--ease)}
-.promo-float.show{transform:none;opacity:1;pointer-events:auto}
-.promo-float video{display:block;width:100%;aspect-ratio:16/9;background:#000}
-.promo-body{padding:14px 16px 16px}
-.promo-kicker{font-family:var(--font-mono);font-size:10px;letter-spacing:.2em;color:var(--accent);margin:0 0 8px}
-.promo-title{font-size:1.02rem;font-weight:800;line-height:1.5;margin:0 0 6px;color:var(--ink)}
-.promo-sub{font-size:.82rem;color:var(--muted);line-height:1.7;margin:0 0 12px}
-.promo-cta{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--accent-ink);
-  font-size:13px;font-weight:700;letter-spacing:.06em;border-radius:999px;padding:10px 18px}
-.promo-close{position:absolute;top:2px;right:2px;width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;z-index:3;
-  -webkit-tap-highlight-color:transparent;touch-action:manipulation;
-  background:rgba(0,0,0,.55);color:#fff;font-size:17px;line-height:1;display:flex;align-items:center;justify-content:center}
-.promo-sound{position:absolute;top:2px;left:2px;width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;z-index:3;
-  -webkit-tap-highlight-color:transparent;touch-action:manipulation;
-  background:rgba(0,0,0,.55);color:#fff;font-size:15px;line-height:1;display:flex;align-items:center;justify-content:center}
-@media(max-width:760px){.promo-float{right:12px;bottom:12px;left:12px;width:auto}}
+
+/* ===== 2026-12-07 改版新增 ===== */
+/* 配色语义（自审记录见改版报告）：
+   #F26430 橙色：只用于付费按钮（扫码付款 / 报名），全站唯一；
+   #F5B301 / #4ADE80 / #FB7185 / #38BDF8：只用于四大课程卡片的顶线＋序号芯片，
+   一色 = 一个板块，不作他用；
+   #c9f24e 柠檬绿：全站强调色（高亮、选中、圆点），沿用旧站；
+   正文、次要文字一律 ink / muted，不用彩色。 */
+.hero-video{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#000}
+.hero-video video{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.hero-cap{position:absolute;left:12px;bottom:10px;background:rgba(0,0,0,.62);color:#fff;font-size:13px;padding:5px 10px;border-radius:999px}
+.hero-note{margin-top:10px;color:var(--muted);font-size:13.5px}
+.hero-cta-row{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap;align-items:center}
+.pay-btn{display:inline-flex;align-items:center;gap:6px;background:#F26430;color:#fff;border:1px solid #F26430;border-radius:999px;padding:12px 24px;font-weight:700;font-size:16px;line-height:1}
+.pay-btn:hover{color:#fff;background:#d9541f;border-color:#d9541f}
+.pay-btn,.course-card,.line-card{transition:transform .25s ease,box-shadow .25s ease,background-color .25s ease,border-color .25s ease}
+.course-card:hover,.line-card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,0,0,.28)}
+.course-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:26px}
+.course-card{border:1px solid var(--line);border-radius:18px;background:var(--card);padding:24px 22px;border-top:3px solid var(--sc);display:flex;flex-direction:column}
+.sc-chip{display:inline-flex;width:34px;height:34px;border-radius:10px;background:var(--sc);color:#10130a;font-weight:800;align-items:center;justify-content:center;font-size:15px}
+.course-card h3{font-size:26px;margin:14px 0 6px}
+.sc-lede{color:var(--muted);font-size:15.5px;line-height:1.7}
+.sc-free{margin:14px 0 0;padding:0;list-style:none}
+.sc-free li{padding:8px 0 8px 22px;position:relative;border-top:1px dashed var(--line);font-size:15px;line-height:1.65}
+.sc-free li:before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+.sc-free li b{color:var(--ink)}
+.sc-foot{margin-top:auto;padding-top:18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.sc-price{font-size:26px;font-weight:800}
+.sc-price small{font-size:13px;color:var(--muted);font-weight:400}
+.ink-link{color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:1px}
+.line-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.line-card{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card)}
+.line-card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.line-body{padding:18px 20px 20px}
+.line-body h3{font-size:21px;margin:0 0 6px}
+.line-body p{color:var(--muted);font-size:14.5px;line-height:1.7;margin:0 0 14px}
+.line-tag{display:inline-block;font-size:12.5px;font-weight:700;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:4px 10px;margin-bottom:12px}
+.shp-wrap{display:flex;gap:28px;align-items:flex-start;flex-wrap:wrap;margin-top:26px}
+.shp-video{flex:0 0 280px}
+.shp-video video{width:100%;border-radius:18px;border:1px solid var(--line);display:block;aspect-ratio:9/16;object-fit:cover;background:#000}
+.shp-text{flex:1 1 320px}
+.shp-text h3{font-size:22px;margin:0 0 10px}
+.shp-text p{color:var(--muted);font-size:15.5px;line-height:1.8;margin:0 0 12px}
+.shp-qr{flex:0 0 230px;border:1px solid var(--line);border-radius:18px;background:var(--card);padding:20px;text-align:center}
+.shp-qr img{width:190px;height:190px;border-radius:12px;display:block;margin:0 auto 12px}
+.shp-qr b{display:block;font-size:15px}
+.shp-qr span{color:var(--muted);font-size:13px}
+@media (max-width:760px){
+  .course-grid{grid-template-columns:1fr}
+  .line-grid{grid-template-columns:1fr}
+  .shp-wrap{flex-direction:column}
+  .shp-video{flex:none;width:100%;max-width:300px}
+  .shp-qr{flex:none;width:100%}
+}
+
 </style>
 <script type="text/javascript">
     // 自访排除：带 ?self=1 打开一次，本浏览器以后不再计入统计；?self=0 恢复统计
@@ -705,23 +727,18 @@ body.locked{overflow:hidden}
     <a class="brand" href="#top" aria-label="回到首页">
       <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="4" width="56" height="56" rx="14" fill="#c9f24e"/><path d="M15 21 L24.5 43 L32 27 L39.5 43 L49 21" fill="none" stroke="#10130a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <b>wswin</b><span class="sep">/</span>
-      <small>AI 教学 · 短视频 · AI 资讯</small>
+      <small>AI 视频网站</small>
     </a>
     <nav class="nav" aria-label="站内导航">
-      <a href="#news"><span class="idx">01</span>资讯</a>
-      <a href="#tutorials" data-filter="ai"><span class="idx">02</span>AI 教程</a>
-      <a href="#tutorials" data-filter="sv"><span class="idx">03</span>短视频教程</a>
-      <a href="#live"><span class="idx">04</span>直播</a>
-      <a href="#platforms"><span class="idx">05</span>平台演示</a>
-      <a href="#pricing"><span class="idx">06</span>定价</a>
+      <a href="#courses"><span class="idx">01</span>付费板块</a>
+      <a href="#lines"><span class="idx">02</span>三大板块</a>
+      <a href="#shipinhao"><span class="idx">03</span>视频号</a>
+      <a href="#news"><span class="idx">04</span>咨询</a>
+      <a href="#pricing"><span class="idx">05</span>付费内容</a>
       <a class="enroll-pill" href="#enroll">报名</a>
-      <a href="#about"><span class="idx">08</span>关于我</a>
-      <a href="#posters"><span class="idx">09</span>海报栏</a>
-      <a href="#wall"><span class="idx">10</span>学员评价</a>
-      <a href="#faq"><span class="idx">11</span>常见问题</a>
-      <a href="member.html"><span class="idx">12</span>会员专区</a>
-      <a href="topics/"><span class="idx">13</span>智库</a>
-      <a href="liuyan.html"><span class="idx">14</span>留言板</a>
+      <a href="member.html"><span class="idx">08</span>会员专区</a>
+      <a href="topics/"><span class="idx">09</span>智库</a>
+      <a href="liuyan.html"><span class="idx">10</span>留言板</a>
     </nav>
     <div class="mast-ctl">
       <span class="clock" id="clock" aria-hidden="true">--:--:--</span>
@@ -736,43 +753,171 @@ body.locked{overflow:hidden}
 <main id="top">
 
 <!-- ============ HERO / 关于 ============ -->
-<section class="hero">
-  <div class="wrap hero-inner">
-    <p class="kicker"><span class="dot"></span>AI TEACHING × SHORT VIDEOS × AI NEWS<span class="line"></span></p>
-    <h1 class="">把 AI 的前沿，讲成<span class="hl">普通人听得懂</span>的话。</h1>
-    <p class="lede">我是 <strong>wswin</strong>。主要为普通人服务，尤其是 45 岁以上想学 AI、想做短视频的人。持续整理 AI 圈的实用动态，筛掉水分，只留下真正有用的——写成教程，拍成短视频。站内资讯与教程 <strong>全免费</strong>，工具链也坚持 <strong>¥0 可复刻</strong>，不掏钱也能动手。</p>
-    <div class="stats" role="list" aria-label="网站数据">
-      <div class="stat" role="listitem"><b>13<em>篇</em></b><span>原创教学与资讯</span></div>
-      <div class="stat" role="listitem"><b>5<em>篇</em></b><span>本期 AI 资讯</span></div>
-      <div class="stat" role="listitem"><b>8<em>篇</em></b><span>实战教程</span></div>
-      <div class="stat" role="listitem"><b>¥0<em></em></b><span>工具成本 · 全免费</span></div>
+<section class="hero" aria-label="首页主视觉">
+  <div class="hero-copy">
+    <p class="kicker">AI 视频网站</p>
+    <h1>把 AI 讲清楚，<span class="hl">拍成视频</span>。</h1>
+    <p class="lede">用 AI 做视频、教人用 AI、把古诗拍成水彩画。前半免费，后半收费，扫码付款。</p>
+    <div class="hero-cta-row">
+      <a class="pay-btn" href="#courses">看看四大付费课 →</a>
+      <a class="btn-ink" href="#news">先看今天的咨询 →</a>
     </div>
-    <div class="hero-foot">
-      <a class="go-link" href="#news">↓ 浏览本期 AI 资讯</a>
+    <div class="hero-stats">
+      <div class="stat"><b>23 集</b><span>古诗水彩视频</span></div>
+      <div class="stat"><b>每天 5 篇</b><span>AI 咨询</span></div>
+      <div class="stat"><b>4 大板块</b><span>付费内容</span></div>
+    </div>
+  </div>
+  <div class="hero-media">
+    <div class="hero-video">
+      <video src="videos/shanju-loop.mp4" poster="videos/shanju-poster.jpg" autoplay muted loop playsinline></video>
+      <span class="hero-cap">《山居秋暝》· 水彩 AI 视频</span>
+    </div>
+    <p class="hero-note">完整版 44 秒在 B 站：<a href="https://www.bilibili.com/video/BV1oKCVzdEVS" target="_blank" rel="noopener">点这里看 ↗</a></p>
+  </div>
+</section>
+
+
+
+<section class="sec" id="courses">
+  <div class="sec-head">
+    <div>
+      <h2 class="sec-title"><span class="sec-idx">01</span>四大付费板块</h2>
+      <p class="sec-sub">每个板块前半免费、后半收费。先看免费部分，觉得值再扫码付款。</p>
+    </div>
+  </div>
+  <div class="course-grid">
+    <article class="course-card" style="--sc:#F5B301">
+      <span class="sc-chip">01</span>
+      <h3>如何建网站</h3>
+      <p class="sc-lede">从零搭一个自己的网站：不用写代码也能上线，域名、托管、发布一次讲清。</p>
+      <ul class="sc-free">
+        <li><b>免费：</b>想清楚网站是给谁看的、用来干什么</li>
+        <li><b>免费：</b>域名怎么选、托管为什么用 GitHub Pages（0 元）</li>
+        <li><b>免费：</b>写第一个页面、发布上线、手机上检查</li>
+      </ul>
+      <div class="sc-foot">
+        <span class="sc-price">¥39.9 <small>/ 全套</small></span>
+        <a class="pay-btn" href="courses/jianzao.html#pay">扫码付款</a>
+        <a class="ink-link" href="courses/jianzao.html">先看免费部分 →</a>
+      </div>
+    </article>
+    <article class="course-card" style="--sc:#4ADE80">
+      <span class="sc-chip">02</span>
+      <h3>如何学 AI</h3>
+      <p class="sc-lede">从第一个 AI 工具开始：提问的姿势、每天 10 分钟的习惯、避坑三件套。</p>
+      <ul class="sc-free">
+        <li><b>免费：</b>装好第一个 AI 工具，先用熟一个，别贪多</li>
+        <li><b>免费：</b>提问的正确姿势：背景＋目标＋格式＋一个例子</li>
+        <li><b>免费：</b>避坑三件套：幻觉要核实、隐私别乱传、付费别急着充</li>
+      </ul>
+      <div class="sc-foot">
+        <span class="sc-price">¥39.9 <small>/ 全套</small></span>
+        <a class="pay-btn" href="courses/xue-ai.html#pay">扫码付款</a>
+        <a class="ink-link" href="courses/xue-ai.html">先看免费部分 →</a>
+      </div>
+    </article>
+    <article class="course-card" style="--sc:#FB7185">
+      <span class="sc-chip">03</span>
+      <h3>如何用 AI 生成视频</h3>
+      <p class="sc-lede">提示词、首帧锁定、10 秒一段多段拼接。</p>
+      <ul class="sc-free">
+        <li><b>免费：</b>选工具：先用免费额度，哪个顺手用哪个</li>
+        <li><b>免费：</b>写提示词：主体＋动作＋镜头＋风格，一句话说清</li>
+        <li><b>免费：</b>首帧锁定、10 秒一段、多段拼接、配音加字幕</li>
+      </ul>
+      <div class="sc-foot">
+        <span class="sc-price">¥39.9 <small>/ 全套</small></span>
+        <a class="pay-btn" href="courses/ai-shipin.html#pay">扫码付款</a>
+        <a class="ink-link" href="courses/ai-shipin.html">先看免费部分 →</a>
+      </div>
+    </article>
+    <article class="course-card" style="--sc:#38BDF8">
+      <span class="sc-chip">04</span>
+      <h3>自动系统</h3>
+      <p class="sc-lede">无人值守：人不在场，事照样办。睡觉时系统也在干活，24 小时不打烊。</p>
+      <ul class="sc-free">
+        <li><b>免费：</b>什么是自动系统：触发器＋动作＋定时</li>
+        <li><b>免费：</b>好处：睡觉时干活、24 小时不打烊、人只做决策</li>
+        <li><b>免费：</b>挑一件每天重复的活，搭第一个自动任务</li>
+      </ul>
+      <div class="sc-foot">
+        <span class="sc-price">¥39.9 <small>/ 全套</small></span>
+        <a class="pay-btn" href="courses/zidong.html#pay">扫码付款</a>
+        <a class="ink-link" href="courses/zidong.html">先看免费部分 →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="sec" id="lines">
+  <div class="sec-head">
+    <div>
+      <h2 class="sec-title"><span class="sec-idx">02</span>三大板块</h2>
+      <p class="sec-sub">B 站讲 AI、快手讲养生、YouTube 讲古诗——长期做，每天更新。</p>
+    </div>
+  </div>
+  <div class="line-grid">
+    <article class="line-card">
+      <img src="img-07.jpg" alt="B站 AI 内容：AI 生成视频">
+      <div class="line-body">
+        <span class="line-tag">B 站 · wswin007</span>
+        <h3>讲 AI</h3>
+        <p>每期一个 AI 工具，真机实测。先放几秒成品，再讲怎么做——只讲方法，不提花钱。</p>
+        <a class="go-link" href="https://space.bilibili.com/3747585877609501" target="_blank" rel="noopener">去 B 站看 →</a>
+      </div>
+    </article>
+    <article class="line-card">
+      <img src="img-kuaishou.jpg" alt="快手养生故事《四气调神大论》">
+      <div class="line-body">
+        <span class="line-tag">快手 · 老来乐健康养生</span>
+        <h3>讲养生故事</h3>
+        <p>《黄帝内经》插画养生故事，每个故事都有书可查、有根有据。开篇大字读题，古白掺半，草药只教认不教吃。</p>
+        <a class="go-link" href="https://v.kuaishou.com/K8ESMR4z" target="_blank" rel="noopener">去快手看 →</a>
+      </div>
+    </article>
+    <article class="line-card">
+      <img src="img-qiantang.jpg" alt="YouTube 古诗《钱塘湖春行》水彩">
+      <div class="line-body">
+        <span class="line-tag">YouTube · 古诗</span>
+        <h3>讲古诗</h3>
+        <p>白居易、王维、苏轼、杜甫、辛弃疾、李白——水彩画面加朗读，配英文字幕，给海外华人和学中文的老外看。</p>
+        <a class="go-link" href="https://www.bilibili.com/video/BV1oKCVzdEVS" target="_blank" rel="noopener">先看样片《山居秋暝》 →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="sec" id="shipinhao">
+  <div class="sec-head">
+    <div>
+      <h2 class="sec-title"><span class="sec-idx">03</span>视频号作品展示</h2>
+      <p class="sec-sub">视频号「威圣汶铖」：早安视频系列，清晨场景、纯画面、无字无音乐。</p>
+    </div>
+  </div>
+  <div class="shp-wrap">
+    <div class="shp-video">
+      <video src="videos/zaoan-huaxin.mp4" poster="videos/zaoan-poster.jpg" controls playsinline></video>
+    </div>
+    <div class="shp-text">
+      <h3>早安视频系列</h3>
+      <p>一条城市苏醒、一条花卉大自然，都是 10 秒以内的清晨画面。画面里必须是升起来的光——日出、晨光、晨雾、露珠；落日、黄昏、夜景一律不进这条线。</p>
+      <p>样片：花信子的一天，清晨花园。</p>
+    </div>
+    <div class="shp-qr">
+      <img src="qr-shipinhao.jpg" alt="视频号 威圣汶铖 二维码">
+      <b>视频号：威圣汶铖</b>
+      <span>扫码关注</span>
     </div>
   </div>
 </section>
 
-<!-- ============ INVITE ============ -->
-<aside class="invite" aria-label="Muse 好友邀请">
-  <div class="wrap invite-inner">
-    <div class="invite-copy">
-      <p class="invite-kicker"><span class="dot"></span>INVITE · 好友邀请</p>
-      <p class="invite-msg">快来看看你的个人 AI 智能体 <strong>Muse</strong>——加入后 <strong>48 小时内</strong>在「设置」里兑现邀请码，我们<strong>各得 10 亿</strong> Muse 词元。</p>
-    </div>
-    <div class="invite-act">
-      <button class="invite-code" id="inviteCodeBtn" data-code="KFKHN7" aria-label="复制邀请码 KFKHN7"><span>KFKHN7</span><span class="invite-copyhint" id="inviteCopyHint">复制</span></button>
-      <a class="invite-go" href="https://muse.ai/join" target="_blank" rel="noopener">去领取 →</a>
-    </div>
-  </div>
-</aside>
-
-<!-- ============ 01 NEWS ============ -->
+<!-- ============ 04 NEWS ============ -->
 <section class="section" id="news">
   <div class="wrap">
     <div class="sec-head">
-      <span class="sec-idx">01</span>
-      <h2 class="sec-title">AI 资讯</h2>
+      <span class="sec-idx">04</span>
+      <h2 class="sec-title">每天的咨询</h2>
       <span class="sec-rule"></span>
       <span class="sec-meta">12-07 · 每日更新 · 本期 5 篇</span>
     </div>
@@ -833,182 +978,11 @@ body.locked{overflow:hidden}
   </div>
 </section>
 
-<!-- ============ 02-03 TUTORIALS ============ -->
-<section class="section" id="tutorials">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="sec-idx">02 / 03</span>
-      <h2 class="sec-title">教程</h2>
-      <span class="sec-rule"></span>
-      <span class="sec-meta">8 篇 · 全免费 · 工具链可复刻</span>
-    </div>
-
-    <div class="chips" role="tablist" aria-label="教程分类筛选">
-      <button class="chip on" data-f="all" role="tab" aria-selected="true">全部<span class="n">8</span></button>
-      <button class="chip" data-f="ai" role="tab" aria-selected="false">AI 教程<span class="n">6</span></button>
-      <button class="chip" data-f="sv" role="tab" aria-selected="false">短视频教程<span class="n">2</span></button>
-    </div>
-
-    <div class="tut-grid">
-      <a class="card-link" href="articles/art-t1.html"><article class="tut-card" data-cat="ai" data-open="art-t1" data-type="tutorial" aria-label="阅读：提示词不会写？这 37 个短语先抄下来">
-        <div class="tut-img"><img src="img-06.jpg" alt="提示词写作：魔法棒与键盘插画" width="640" height="400"  loading="lazy" decoding="async" /><span class="tut-cat">AI · 提示词</span></div>
-        <div class="tut-body">
-          <h4>提示词不会写？这 37 个短语先抄下来</h4>
-          <p class="exc">指令的最后一句决定回答下限。"超人级思考"模式的本质是给模型思考预算：方法论先装脑子里，清单再慢慢攒。</p>
-          <div class="card-meta"><span>2026-09-30</span><span>约 5 分钟</span><span class="rm">阅读全文 →</span></div>
-        </div>
-      </article></a>
-
-      <a class="card-link" href="articles/art-t2.html"><article class="tut-card" data-cat="sv" data-open="art-t2" data-type="tutorial" aria-label="阅读：一句话提示词，做出 AE 级动效">
-        <div class="tut-img"><img src="img-07.jpg" alt="AI 视频制作：动效插画" width="640" height="400"  loading="lazy" decoding="async" /><span class="tut-cat">短视频 · AI 视频</span></div>
-        <div class="tut-body">
-          <h4>一句话提示词，做出 AE 级动效：Opus 5.5 正在改写视频制作规则</h4>
-          <p class="exc">一张户型图变出全套图纸与 3D 效果图，一句话提示词生成带 BGM 卡点的动态图形——视频制作的门槛，从"会软件"变成了"会说话"。</p>
-          <div class="card-meta"><span>2026-09-30</span><span>约 5 分钟</span><span class="rm">阅读全文 →</span></div>
-        </div>
-      </article></a>
-
-      <a class="card-link" href="articles/art-t3.html"><article class="tut-card" data-cat="sv" data-open="art-t3" data-type="tutorial" aria-label="阅读：AI 配音全免费：本地跑，不花一分钱">
-        <div class="tut-img"><img src="img-08.jpg" alt="AI 配音：本地语音合成插画" width="640" height="400"  loading="lazy" decoding="async" /><span class="tut-cat">短视频 · 配音</span></div>
-        <div class="tut-body">
-          <h4>AI 配音全免费：本地跑，不花一分钱</h4>
-          <p class="exc">手机端 yovoice 本地离线配音，开源的 ElevenLabs 替代品自己跑模型——配音 + 出镜 + 剪辑可以串成一条全免费流水线。</p>
-          <div class="card-meta"><span>2026-09-30</span><span>约 5 分钟</span><span class="rm">阅读全文 →</span></div>
-        </div>
-      </article></a>
-
-      <a class="card-link" href="articles/art-t4.html"><article class="tut-card" data-cat="ai" data-open="art-t4" data-type="tutorial" aria-label="阅读：Gemini 修图加本地生图实测">
-        <div class="tut-img"><img src="img-09.jpg" alt="AI 修图：图像编辑插画" width="640" height="400"  loading="lazy" decoding="async" /><span class="tut-cat">AI · 修图生图</span></div>
-        <div class="tut-body">
-          <h4>手机修图师要失业了？Gemini 修图 + 本地生图实测</h4>
-          <p class="exc">保真、风格、范围——三句话写全翻车率大减。加上 Qwen-Image 本地部署，不上传、不排队，隐私也守得住。</p>
-          <div class="card-meta"><span>2026-09-30</span><span>约 5 分钟</span><span class="rm">阅读全文 →</span></div>
-        </div>
-      </article></a>
-
-      <a class="card-link" href="articles/art-t5.html"><article class="tut-card" data-cat="ai" data-open="art-t5" data-type="tutorial" aria-label="阅读：Skill 生态正在爆发">
-        <div class="tut-img"><img src="img-10.jpg" alt="Agent Skill 生态插画" width="640" height="400"  loading="lazy" decoding="async" /><span class="tut-cat">AI · Agent</span></div>
-        <div class="tut-body">
-          <h4>Agent 的"应用商店"来了：Skill 生态正在爆发</h4>
-          <p class="exc">SkillNet 索引几十万开源技能，随取随用。与其收藏 100 个提示词，不如给 Agent 装 10 个靠谱的 skill——能力可以外挂。</p>
-          <div class="card-meta"><span>2026-09-30</span><span>约 5 分钟</span><span class="rm">阅读全文 →</span></div>
-        </div>
-      </article></a>
-
-      <a class="card-link" href="articles/art-t6.html"><article class="tut-card" data-cat="ai" data-open="art-t6" data-type="tutorial" aria-label="阅读：个人 AI 助理开战">
-        <div class="tut-img"><img src="img-11.jpg" alt="个人 AI 助理对比插画" width="640" height="400"  loading="lazy" decoding="async" /><span class="tut-cat">AI · 智能体</span></div>
-        <div class="tut-body">
-          <h4>个人 AI 助理开战：Muse、Manus Cue、Grok Bot，谁更像你的管家？</h4>
-          <p class="exc">Cue 想给你一群"数字员工"，Muse 想给你一个"数字管家"，Grok Bot 想给你一个"调度台"——先想清你最想甩掉哪件重复性工作。</p>
-          <div class="card-meta"><span>2026-09-30</span><span>约 5 分钟</span><span class="rm">阅读全文 →</span></div>
-        </div>
-      </article></a>
-
-      <a class="card-link" href="articles/art-t7.html"><article class="tut-card" data-cat="ai" data-open="art-t7" data-type="tutorial" aria-label="阅读：把 AI 装进微信和日历">
-        <div class="tut-img"><img src="img-12.jpg" alt="AI 接入微信与日历插画" width="640" height="400"  loading="lazy" decoding="async" /><span class="tut-cat">AI · 生活流</span></div>
-        <div class="tut-body">
-          <h4>把 AI 装进微信和日历：这才是 AI 融入生活的正确姿势</h4>
-          <p class="exc">AI 接入微信、邮箱、日历，定时推送定时整理，人睡觉 AI 干活。AI 真正融入生活的标志，是你"想不起"它。</p>
-          <div class="card-meta"><span>2026-09-30</span><span>约 5 分钟</span><span class="rm">阅读全文 →</span></div>
-        </div>
-      </article></a>
-
-      <a class="card-link" href="articles/art-t8.html"><article class="tut-card" data-cat="ai" data-open="art-t8" data-type="tutorial" aria-label="阅读：普通人靠 AI 搞钱的几条路">
-        <div class="tut-img"><img src="img-13.jpg" alt="AI 变现实思路插画" width="640" height="400"  loading="lazy" decoding="async" /><span class="tut-cat">AI · 变现</span></div>
-        <div class="tut-body">
-          <h4>普通人靠 AI 搞钱的几条路</h4>
-          <p class="exc">出海网站、卖服务、搭收款基建、定小目标倒推——四条路共同点都是"AI 降本 + 信息差变现"，先选一条跑通最小闭环。</p>
-          <div class="card-meta"><span>2026-09-30</span><span>约 5 分钟</span><span class="rm">阅读全文 →</span></div>
-        </div>
-      </article></a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 04 LIVE ============ -->
-<section class="section" id="live">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="sec-idx">04</span>
-      <h2 class="sec-title">直播</h2>
-      <span class="sec-rule"></span>
-      <span class="sec-meta">LIVE ROOM · KUAISHOU</span>
-    </div>
-    <div class="live-box">
-      <span class="live-status"><span class="pulse"></span>READY · 快手直播间</span>
-      <h3>直播间在快手，开播见。</h3>
-      <p class="sub">和文章互补：直播间里只做一件事——<strong style="color:var(--ink)">现场动手</strong>。教程看完还不会的地方，来直播间看我一步一步操作，有问题当场问。</p>
-      <p><a class="go-link" href="https://v.kuaishou.com/K8ESMR4z" target="_blank" rel="noopener">↗ 去快手直播间（老来乐健康唠嗑）</a></p>
-      <div class="live-plans">
-        <div class="live-plan">
-          <span class="no">PROGRAM 01</span>
-          <h5>AI 工具实操演示</h5>
-          <p>配音、修图、生图、提示词——教程里提到的工具，直播间现场跑一遍，成功和翻车你都看得到。</p>
-        </div>
-        <div class="live-plan">
-          <span class="no">PROGRAM 02</span>
-          <h5>短视频制作全流程</h5>
-          <p>从选题、文案、配音到出片剪辑，一条短视频的完整生产线，直播拆开给你看。</p>
-        </div>
-        <div class="live-plan">
-          <span class="no">PROGRAM 03</span>
-          <h5>AI 资讯深读</h5>
-          <p>当天最重要的 AI 动态，直播展开聊：意味着什么、跟普通人的关系、到底该不该跟进。</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 05 PLATFORMS ============ -->
-<section class="section" id="platforms">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="sec-idx">05</span>
-      <h2 class="sec-title">平台演示</h2>
-      <span class="sec-rule"></span>
-      <span class="sec-meta">两个自研平台 · 演示版 · 优势全公开</span>
-    </div>
-    <div class="tut-grid">
-      <article class="tut-card">
-        <div class="tut-body">
-          <div style="display:flex;align-items:center;gap:14px;margin-bottom:10px">
-          <img src="demos/warmtouch-logo.jpg" alt="warm touch 标志" style="width:64px;height:auto;border-radius:14px;display:block">
-          <span class="soon-tag">即将上线</span>
-          </div>
-          <h4>warm touch · 银铃 AI 平台</h4>
-          <p class="exc" style="-webkit-line-clamp:unset">给 2 亿+ 老年人用的服务平台：健康监护、社区智联、老年聊天、购物、旅游五大板块，一屏一事、大字大钮、三秒看懂。</p>
-          <p><strong>案例四句</strong>：原来问题是老年人面对的健康、社区、购物服务分散，小字小钮看不懂；我负责平台框架、小程序与视频号流量；选择是一屏一事、大字大钮、三秒看懂，只走免费方案；结果是框架已成形，五大板块全线搭通，小程序 9 个页面就位，用药提醒、健康记录、防骗知识库现在就能真实使用。</p>
-          <p><strong>自有流量</strong>：视频号粉丝 1.2 万+，视频号↔小程序↔网站三端互通，不买量起步；社区食堂、社区商城已在 App 里跑通。</p>
-          <video class="plat-video" src="demos/promo-warmtouch.mp4" poster="demos/promo-warmtouch-poster.jpg" controls playsinline webkit-playsinline="true" x5-playsinline="true" preload="none" aria-label="warm touch 银铃 AI 平台宣传片" style="display:block;width:100%;max-width:300px;aspect-ratio:9/16;object-fit:cover;border-radius:14px;margin:12px 0;background:#000"></video>
-          <div class="card-meta"><a class="demo-btn" href="demos/warmtouch/index.html">进入演示 →</a><a class="drill" href="demos/analysis.html">我们的优势 →</a></div>
-          <div class="sub-links"><a href="demos/warmtouch-loop.html">闭环演示</a><span class="sep">·</span><a href="demos/warmtouch-partner.html">授权合作方案</a><span class="sep">·</span><a href="warmtouch/index.html">社区商城·食堂</a></div>
-        </div>
-      </article>
-      <article class="tut-card">
-        <div class="tut-body">
-          <div style="display:flex;align-items:center;gap:14px;margin-bottom:10px">
-          <img src="demos/showroom-logo-2026.jpg" alt="带货样板间 ShowRoom 标志" style="width:64px;height:auto;border-radius:14px;display:block">
-          <span class="soon-tag">即将上线</span>
-          </div>
-          <h4>带货样板间 ShowRoom · 矩阵带货</h4>
-          <p class="exc" style="-webkit-line-clamp:unset">给产品商看的样板间：AI 写脚本、多号矩阵发布、数字人直播、分销出单——卖的不是货，是能证明闭环的数据。</p>
-          <p><strong>案例四句</strong>：原来问题是产品商看不到 AI 生产、矩阵发布、数字人直播、分销出单这一闭环的真凭实据；我负责做一个能看的样板间与数据看板；选择是先做演示版、全量留痕，不堆量起步；结果是演示版已上线，看板为演示数据，真实出单目前为零。</p>
-          <p><strong>产能与获客</strong>：AI 全链生产线，出片不靠堆人；AI 自动获客大数据抓精准客户，招商开店、商品求购两类需求一起抓。</p>
-          <video class="plat-video" src="demos/promo-showroom.mp4" poster="demos/promo-showroom-poster.jpg" controls playsinline webkit-playsinline="true" x5-playsinline="true" preload="none" aria-label="ShowRoom 矩阵带货宣传片" style="display:block;width:100%;max-width:300px;aspect-ratio:9/16;object-fit:cover;border-radius:14px;margin:12px 0;background:#000"></video>
-          <div class="card-meta"><a class="demo-btn" href="demos/showroom/index.html">进入演示 →</a><a class="drill" href="demos/analysis.html">我们的优势 →</a></div>
-          <div class="sub-links"><a href="demos/showroom/index.html#dashboard">数据看板</a><span class="sep">·</span><a href="demos/showroom/index.html#leads">AI 获客演示</a><span class="sep">·</span><a href="demos/showroom/index.html#distribution">选品分销</a></div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
 <!-- ============ 06 PRICING ============ -->
 <section class="section" id="pricing">
   <div class="wrap">
     <div class="sec-head">
-      <span class="sec-idx">06</span>
+      <span class="sec-idx">05</span>
       <h2 class="sec-title">定价</h2>
       <span class="sec-rule"></span>
       <span class="sec-meta">FREE · 永久免费 / PRO · 正式开售</span>
@@ -1055,7 +1029,7 @@ body.locked{overflow:hidden}
         </ul>
         <div class="price-foot">
           <p>以上内容会持续更新，且会一直免费。</p>
-          <a class="go-link" href="#tutorials">↓ 从免费教程开始</a>
+          <a class="go-link" href="#courses">↓ 先看免费部分</a>
         </div>
       </div>
       <div class="price pro">
@@ -1217,7 +1191,7 @@ body.locked{overflow:hidden}
 <section class="section" id="enroll">
   <div class="wrap">
     <div class="sec-head">
-      <span class="sec-idx">07</span>
+      <span class="sec-idx">06</span>
       <h2 class="sec-title">学员报名</h2>
       <span class="sec-rule"></span>
       <span class="sec-meta">ENROLL · 三步开通会员课</span>
@@ -1239,131 +1213,8 @@ body.locked{overflow:hidden}
       </aside>
     </div>
     <div class="enroll-fit">
-      <p><b>适合谁：</b>零基础、想用 AI 做短视频的 45+ 朋友。拿不准先别付款——教程区 8 篇实战教程全免费，先跟着做一篇，跟得上再报名。</p>
-      <a class="btn-ink" href="#tutorials">先看免费教程 →</a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 08 ABOUT ============ -->
-<section class="section" id="about">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="sec-idx">08</span>
-      <h2 class="sec-title">关于我</h2>
-      <span class="sec-rule"></span>
-      <span class="sec-meta">PROFILE</span>
-    </div>
-    <div class="about-grid">
-      <div class="about-left">
-        <p class="hook">每天做一件小事：<em>把 AI 讲清楚。</em></p>
-        <p>从全球AI圈的实战派博主分享里筛动态，只留真正有用的——整理成<strong>教程</strong>和<strong>资讯解读</strong>，正在持续补充。工具写清价格和免费额度，坑写清楚，最后一定给一句"普通人怎么用"。</p>
-        <p>短视频创作同样坚持实战验证：<strong>每天一条短视频的生产节奏</strong>，从选题、口播、批量出片到平台排期，全链路自己跑过。这里的教程讲的每一个方法，都是这条生产线的真实输出。</p>
-        <p>工具观很简单：<strong>能 0 元办到的事，绝不推荐你先掏钱。</strong>本地免费方案永远优先，免费额度先跑通，真的不够用再谈付费。</p>
-      </div>
-      <aside class="about-facts" aria-label="档案数据">
-        <div class="fact"><span class="k">NEWS</span><span class="v">本期 <em>5 篇</em> AI 资讯解读</span></div>
-        <div class="fact"><span class="k">TUTORIALS</span><span class="v"><em>8 篇</em>实战教程已收录</span></div>
-        <div class="fact"><span class="k">LIVE</span><span class="v">直播间 <a href="https://v.kuaishou.com/K8ESMR4z" target="_blank" rel="noopener">快手 ↗</a></span></div>
-        <div class="fact"><span class="k">BUDGET</span><span class="v"><em>¥0</em> 工具成本全免费</span></div>
-        <div class="foot">
-          <a class="gh-link" href="https://github.com/wswinwswin" target="_blank" rel="noopener">GitHub → wswinwswin ↗</a>
-        </div>
-      </aside>
-    </div>
-
-    <div class="follow">
-      <div class="follow-head">
-        <span class="follow-kicker">HOW TO WORK WITH ME</span>
-        <h3 class="follow-title">怎样合作</h3>
-        <span class="follow-rule"></span>
-      </div>
-      <p>三步就行：第一步，加微信说清来意，是学课还是谈合作；第二步，学课先免费试听第 1 课，合作先看平台演示；第三步，觉得对路再往下谈，报名、咨询统一走微信。</p>
-      <div class="follow-head">
-        <span class="follow-kicker">FOLLOW EVERYWHERE</span>
-        <h3 class="follow-title">全平台关注</h3>
-        <span class="follow-rule"></span>
-      </div>
-      <div class="wechat-row">
-      <div class="wechat-card">
-        <span class="plat-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.3 2.8a6 6 0 1 1 0 12 6 6 0 1 1 0-12zM16.9 10.2a3.9 3.9 0 1 1 0 7.8 3.9 3.9 0 1 1 0-7.8zM6.3 13.3L4.6 16.9L8.6 14.9zM15.4 16.9L14 19.7L17.3 18zM6.9 8.55a.95.95 0 1 0 0-1.9.95.95 0 1 0 0 1.9zM9.7 8.55a.95.95 0 1 0 0-1.9.95.95 0 1 0 0 1.9zM15.8 14.2a.8.8 0 1 0 0-1.6.8.8 0 1 0 0 1.6zM17.9 14.2a.8.8 0 1 0 0-1.6.8.8 0 1 0 0 1.6z"/></svg></span>
-        <span class="plat-tx"><b>微信</b><span class="plat-sub">顺理成章 · 个人微信</span></span>
-        <div class="wechat-qrcode">
-          <img src="img-14.jpg" alt="wswin 个人微信二维码（昵称：顺理成章），打开微信扫一扫添加好友" width="888" height="1140"  loading="lazy" decoding="async" />
-          <span class="wechat-cap">扫码添加微信</span>
-        </div>
-      </div>
-      <div class="wechat-card">
-        <span class="plat-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span>
-        <span class="plat-tx"><b>微信视频号</b><span class="plat-sub">威圣汶铖</span></span>
-        <div class="wechat-qrcode">
-          <img src="qr-shipinhao.jpg" alt="wswin 微信视频号二维码（威圣汶铖），打开微信扫一扫关注" width="686" height="960"  loading="lazy" decoding="async" />
-          <span class="wechat-cap">扫码关注视频号</span>
-        </div>
-      </div>
-      </div>
-      <div class="plat-grid">
-        <a class="plat" href="#about" aria-label="微信公众号 wswin.code，回到关于我区">
-          <span class="plat-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.3 2.8a6 6 0 1 1 0 12 6 6 0 1 1 0-12zM16.9 10.2a3.9 3.9 0 1 1 0 7.8 3.9 3.9 0 1 1 0-7.8zM6.3 13.3L4.6 16.9L8.6 14.9zM15.4 16.9L14 19.7L17.3 18zM6.9 8.55a.95.95 0 1 0 0-1.9.95.95 0 1 0 0 1.9zM9.7 8.55a.95.95 0 1 0 0-1.9.95.95 0 1 0 0 1.9zM15.8 14.2a.8.8 0 1 0 0-1.6.8.8 0 1 0 0 1.6zM17.9 14.2a.8.8 0 1 0 0-1.6.8.8 0 1 0 0 1.6z"/></svg></span>
-          <span class="plat-tx"><b>微信公众号</b><span class="plat-sub">wswin.code · 微信搜索关注</span></span>
-        </a>
-        <a class="plat" href="https://v.kuaishou.com/K8ESMR4z" target="_blank" rel="noopener" aria-label="快手主播页 老来乐健康唠嗑，在新标签页打开">
-          <span class="plat-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 4.6a1.1 1.1 0 0 1 1.1-1.1h2a1.1 1.1 0 0 1 1.1 1.1v14.8a1.1 1.1 0 0 1-1.1 1.1h-2A1.1 1.1 0 0 1 5 19.4zM8.6 9.2L18.4 3.3a.9.9 0 0 1 1.5.7v2.9a.9.9 0 0 1-.4.7l-8.9 5.9a1.2 1.2 0 0 1-2-.9zM8.6 14.8L18.4 20.7a.9.9 0 0 0 1.5-.7v-2.9a.9.9 0 0 0-.4-.7l-8.9-5.9a1.2 1.2 0 0 0-2 .9z"/></svg></span>
-          <span class="plat-tx"><b>快手</b><span class="plat-sub">老来乐健康唠嗑 · ID 1324434060</span></span>
-          <span class="plat-arr">↗</span>
-        </a>
-        <a class="plat" href="https://www.xiaohongshu.com/user/profile/61bb3396000000001000bb08" target="_blank" rel="noopener" aria-label="小红书 老克勒日记，在新标签页打开">
-          <span class="plat-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="4" fill="#ff2442"/><path d="M7 8h10M7 12h10M7 16h6" stroke="#fff" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg></span>
-          <span class="plat-tx"><b>小红书</b><span class="plat-sub">老克勒日记 · 小红书号 1492801457</span></span>
-          <span class="plat-arr">↗</span>
-        </a>
-        <a class="plat" href="https://www.douyin.com/user/MS4wLjABAAAAgiKmh5zgQiEhmF-ThPX-Xc0xga82pm7-IXxRR7LBHzdavr0uAlVYW_97fkIG6VcF" target="_blank" rel="noopener" aria-label="抖音 微羽悟道，在新标签页打开">
-          <span class="plat-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 18V6l10-2v11"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="15" r="2.5"/></svg></span>
-          <span class="plat-tx"><b>抖音</b><span class="plat-sub">微羽🪶悟道 · 抖音号 89104585999</span></span>
-          <span class="plat-arr">↗</span>
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 09 POSTERS ============ -->
-<section class="section" id="posters">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="sec-idx">09</span>
-      <h2 class="sec-title">海报栏</h2>
-      <span class="sec-rule"></span>
-      <span class="sec-meta">POSTERS</span>
-    </div>
-    <div class="poster-grid">
-      <!-- 横版位：标准 16:9。2026-10-26 老克勒明亮教室授课横版上架 -->
-      <figure class="poster">
-        <div class="poster-frame"><img src="poster-16x9.jpg" alt="wswin 网站海报：老克勒在明亮教室授课，大屏幕为花海早安场景" width="2096" height="1184" loading="lazy" decoding="async" /></div>
-        <figcaption><span class="slot">横版位 · 16:9</span></figcaption>
-      </figure>
-      <!-- 竖版位：标准 9:16。2026-10-26 用户上传海报上架 -->
-      <figure class="poster">
-        <div class="poster-frame tall"><img src="poster-9x16.jpg" alt="wswin 网站海报：普通人也能把 AI 用起来" width="941" height="1672" loading="lazy" decoding="async" /></div>
-        <figcaption><span class="slot">竖版位 · 9:16</span></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 10 WALL ============ -->
-<section class="section" id="wall">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="sec-idx">10</span>
-      <h2 class="sec-title">学员评价</h2>
-      <span class="sec-rule"></span>
-      <span class="sec-meta">WALL</span>
-    </div>
-    <div class="wall-empty">
-      <p class="wall-big">这面墙，虚位以待。</p>
-      <p>第一批学员的故事收集中 —— 学完来晒作业，你的评价会挂在这里。</p>
-      <a class="go-link" href="#pricing">↓ 先看课程</a>
+      <p><b>适合谁：</b>零基础、想用 AI 做短视频的 45+ 朋友。拿不准先别付款——四大板块前半全免费，先跟着做一篇，跟得上再报名。</p>
+      <a class="btn-ink" href="#courses">先看免费部分 →</a>
     </div>
   </div>
 </section>
@@ -1372,7 +1223,7 @@ body.locked{overflow:hidden}
 <section class="section" id="faq">
   <div class="wrap">
     <div class="sec-head">
-      <span class="sec-idx">11</span>
+      <span class="sec-idx">07</span>
       <h2 class="sec-title">常见问题</h2>
       <span class="sec-rule"></span>
       <span class="sec-meta">FAQ</span>
@@ -1412,10 +1263,10 @@ body.locked{overflow:hidden}
   <div class="wrap">
     <div class="foot-soc" aria-label="全平台关注">
       <span class="foot-soc-k">FOLLOW</span>
-      <a href="#about">公众号 · wswin.code</a>
+      <a href="#enroll">公众号 · wswin.code</a>
       <a href="https://v.kuaishou.com/K8ESMR4z" target="_blank" rel="noopener">快手 ↗</a>
-      <a href="#about">微信 · 扫码添加</a>
-      <a href="#about">视频号 · 扫码关注</a>
+      <a href="#enroll">微信 · 扫码添加</a>
+      <a href="#shipinhao">视频号 · 扫码关注</a>
       <a href="https://www.xiaohongshu.com/user/profile/61bb3396000000001000bb08" target="_blank" rel="noopener">小红书 ↗</a>
       <a href="liuyan.html">留言板</a>
 
@@ -1673,7 +1524,7 @@ body.locked{overflow:hidden}
   });
 
   /* ---------- active nav ---------- */
-  var secs = ["news","tutorials","live","pricing","about"].map(function(id){ return document.getElementById(id); }),
+  var secs = ["courses","lines","shipinhao","news","pricing"].map(function(id){ return document.getElementById(id); }),
       navLinks = Array.prototype.slice.call(document.querySelectorAll(".nav a"));
   function navTarget(id){
     if (id === "tutorials") {
@@ -1858,16 +1709,6 @@ if (document.readyState === "loading") {
 })();
 </script>
 <!-- floating course promo -->
-<aside class="promo-float" id="promoFloat" aria-label="课程推荐">
-  <button class="promo-close" id="promoClose" aria-label="关闭">✕</button>
-  <button class="promo-sound" id="promoSound" aria-label="声音开关">🔇</button>
-  <video id="promoVideo" src="promo-45plus-m.mp4" poster="promo-45plus-poster.jpg" muted loop playsinline webkit-playsinline="true" x5-playsinline="true" x5-video-player-type="h5" preload="none" aria-label="45岁以上AI视频课程宣传片"></video>
-  <div class="promo-body">
-    <p class="promo-kicker">45+ · AI 零基础可学</p>
-    <p class="promo-title">同龄人都在学 AI，你还在等什么？</p>
-    <p class="promo-sub">专为 45 岁以上打造，AI 辅导编辑视频，每天 10 分钟，带你玩转退休生活。</p>
-    <a class="promo-cta" href="#pricing">了解课程 →</a>
-  </div>
-</aside>
+
 </body>
 </html>
