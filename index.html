@@ -133,7 +133,7 @@ a{color:inherit;text-decoration:none}
 /* ============================================================
    HERO — bio spotlight
    ============================================================ */
-.hero{position:relative;padding:clamp(64px,9vw,120px) 0 clamp(56px,7vw,88px);overflow:hidden}
+.hero{position:relative;max-width:1020px;margin:0 auto;padding:clamp(40px,5vw,64px) clamp(20px,4vw,48px) clamp(36px,4vw,56px);overflow:hidden}
 .hero::before{
   content:"";position:absolute;inset:0;pointer-events:none;
   background-image:
@@ -146,19 +146,19 @@ a{color:inherit;text-decoration:none}
 .hero-inner{position:relative}
 .kicker{
   font-family:var(--font-mono);font-size:11px;letter-spacing:.22em;color:var(--muted);
-  display:flex;align-items:center;gap:12px;margin-bottom:30px;
+  display:flex;align-items:center;gap:12px;margin-bottom:18px;
 }
 .kicker .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
 .kicker .line{flex:1;height:1px;background:var(--line);max-width:280px}
 .hero h1{
   font-family:var(--font-serif);font-weight:900;
-  font-size:clamp(2.4rem,6.4vw,4.6rem);line-height:1.22;letter-spacing:.01em;
-  max-width:16em;margin-bottom:28px;
+  font-size:clamp(1.85rem,3.6vw,2.75rem);line-height:1.32;letter-spacing:.01em;
+  max-width:22em;margin-bottom:16px;
 }
 .hero h1 .hl{color:var(--accent)}
 .hero .lede{
-  font-size:clamp(1.02rem,1.6vw,1.2rem);color:var(--ink-2);line-height:1.9;
-  max-width:44em;margin-bottom:42px;
+  font-size:clamp(.98rem,1.3vw,1.08rem);color:var(--ink-2);line-height:1.85;
+  max-width:44em;margin-bottom:24px;
 }
 .hero .lede strong{color:var(--ink);font-weight:700}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);background:var(--surface)}
@@ -168,6 +168,22 @@ a{color:inherit;text-decoration:none}
 .stat b em{font-style:normal;color:var(--accent);font-size:.72em}
 .stat span{display:block;margin-top:10px;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.14em;color:var(--muted)}
 .hero-foot{margin-top:34px;display:flex;align-items:center;gap:18px}
+/* 首页分区与新闻区同宽居中（2026-12-07）：revamp 的 .sec 原先无容器，内容贴边 */
+.sec{max-width:var(--wrap);margin:0 auto;padding:clamp(56px,7vw,96px) clamp(20px,4vw,48px)}
+/* 封面收紧（2026-12-07）：数据三项横排小字，配图限宽居中 */
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:28px}
+.hero-stats .stat{padding:16px 10px 14px;background:var(--surface)}
+.hero-stats .stat b{font-size:clamp(1.2rem,2vw,1.55rem)}
+.hero-stats .stat span{margin-top:6px}
+.hero-media{max-width:640px;margin:36px auto 0}
+.hero-video{border-radius:14px}
+.hero-video img{aspect-ratio:2/1}
+@media(max-width:760px){
+  .hero-stats .stat{padding:12px 6px 10px}
+  .hero-stats .stat b{font-size:1.1rem}
+  .hero-stats .stat span{font-size:9.5px;letter-spacing:.08em}
+  .hero-media{margin-top:28px}
+}
 .go-link{
   display:inline-flex;align-items:center;gap:10px;
   font-family:var(--font-mono);font-size:12px;letter-spacing:.16em;color:var(--ink);
@@ -762,8 +778,8 @@ body.locked{overflow:hidden}
 <section class="hero" aria-label="首页主视觉">
   <div class="hero-copy">
     <p class="kicker">AI 视频网站</p>
-    <h1>把 AI 讲清楚，<span class="hl">拍成视频</span>。</h1>
-    <p class="lede">用 AI 做视频、教人用 AI、把古诗拍成水彩画。前半免费，后半收费，扫码付款。</p>
+    <h1>免费学 AI 做视频，<span class="hl">学会了再付钱</span>。</h1>
+    <p class="lede">每天 5 篇 AI 干货；4 门课手把手教建网站、学 AI、做视频、搭自动系统。不用写代码，跟着做。</p>
     <div class="hero-cta-row">
       <a class="pay-btn" href="#courses">看看四大付费课 →</a>
       <a class="btn-ink" href="#news">先看今天的咨询 →</a>
