@@ -1,45 +1,19 @@
 {
- "updated": "2026-12-09T07:00:20+08:00",
+ "updated": "2026-12-10T07:02:00+08:00",
  "latest": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "period": "过去24小时",
-  "sessions": 2,
-  "users": 2,
-  "activeMinutes": 10,
+  "sessions": 0,
+  "users": 0,
+  "activeMinutes": 0,
   "byChannel": {},
-  "byDevice": {
-   "Mobile": 1,
-   "PC": 1
-  },
-  "byCountry": {
-   "Malaysia": 1,
-   "Netherlands": 1
-  },
+  "byDevice": {},
+  "byCountry": {},
   "bySource": {},
-  "byBrowser": {
-   "Chrome": 1,
-   "ChromeMobile": 1
-  },
-  "byOS": {
-   "Android": 1,
-   "Windows": 1
-  },
-  "topPages": [
-   {
-    "url": "http://wswin.dpdns.org/",
-    "visits": 1
-   },
-   {
-    "url": "https://wswin.dpdns.org/",
-    "visits": 1
-   }
-  ],
-  "referrers": [
-   {
-    "url": "l.threads.com",
-    "sessions": 1
-   }
-  ],
+  "byBrowser": {},
+  "byOS": {},
+  "topPages": [],
+  "referrers": [],
   "issues": {
    "deadClicks": {
     "count": 0,
@@ -65,43 +39,11 @@
     "count": 0,
     "sessionsPct": 0
    },
-   "avgScrollDepth": 6.5
+   "avgScrollDepth": null
   },
-  "pageDetails": [
-   {
-    "url": "https://wswin.dpdns.org/",
-    "sessions": 1,
-    "users": 1,
-    "activeTime": 12,
-    "scrollDepth": 9,
-    "deadClicks": 0,
-    "rageClicks": 0,
-    "errorClicks": 0,
-    "quickbackClicks": 0,
-    "scriptErrors": 0,
-    "excessiveScroll": 0
-   },
-   {
-    "url": "http://wswin.dpdns.org/",
-    "sessions": 1,
-    "users": 1,
-    "activeTime": 7,
-    "scrollDepth": 4,
-    "deadClicks": 0,
-    "rageClicks": 0,
-    "errorClicks": 0,
-    "quickbackClicks": 0,
-    "scriptErrors": 0,
-    "excessiveScroll": 0
-   }
-  ]
+  "pageDetails": []
  },
  "history": [
-  {
-   "date": "2026-11-09",
-   "sessions": 0,
-   "users": 0
-  },
   {
    "date": "2026-11-10",
    "sessions": 0,
@@ -246,6 +188,11 @@
    "date": "2026-12-08",
    "sessions": 2,
    "users": 2
+  },
+  {
+   "date": "2026-12-09",
+   "sessions": 0,
+   "users": 0
   }
  ]
 }
