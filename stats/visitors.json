@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T06:59:42+08:00",
+ "updated": "2026-12-13T07:00:35+08:00",
  "latest": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "period": "过去24小时",
   "sessions": 0,
   "users": 0,
@@ -44,11 +44,6 @@
   "pageDetails": []
  },
  "history": [
-  {
-   "date": "2026-11-12",
-   "sessions": 0,
-   "users": 0
-  },
   {
    "date": "2026-11-13",
    "sessions": 1,
@@ -191,6 +186,11 @@
   },
   {
    "date": "2026-12-11",
+   "sessions": 0,
+   "users": 0
+  },
+  {
+   "date": "2026-12-12",
    "sessions": 0,
    "users": 0
   }
