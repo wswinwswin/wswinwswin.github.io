@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T07:00:35+08:00",
+ "updated": "2026-12-14T07:00:21+08:00",
  "latest": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "period": "过去24小时",
   "sessions": 0,
   "users": 0,
@@ -41,14 +41,23 @@
    },
    "avgScrollDepth": null
   },
-  "pageDetails": []
+  "pageDetails": [
+   {
+    "url": "http://wswin.dpdns.org/?fbclid=IwZXh0bgNhZW0CMTEAcGRvZgRzcnRjBmFwcF9pZAwyNTYyODEwNDA1NTgAAR-12tDC_Zr1FxEDrFfmW5kFlpQMFjg8sKxQNBWxZT4Y8WnERcsHRDCi9-QlIw_aem_MNHgOafTayBmY1s--nWxMA",
+    "sessions": 0,
+    "users": 0,
+    "activeTime": 0,
+    "scrollDepth": null,
+    "deadClicks": null,
+    "rageClicks": null,
+    "errorClicks": null,
+    "quickbackClicks": null,
+    "scriptErrors": null,
+    "excessiveScroll": null
+   }
+  ]
  },
  "history": [
-  {
-   "date": "2026-11-13",
-   "sessions": 1,
-   "users": 1
-  },
   {
    "date": "2026-11-14",
    "sessions": 0,
@@ -191,6 +200,11 @@
   },
   {
    "date": "2026-12-12",
+   "sessions": 0,
+   "users": 0
+  },
+  {
+   "date": "2026-12-13",
    "sessions": 0,
    "users": 0
   }
