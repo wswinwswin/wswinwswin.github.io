@@ -1,32 +1,41 @@
 {
- "updated": "2026-12-28T06:58:50+08:00",
+ "updated": "2026-12-29T06:58:55+08:00",
  "latest": {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "period": "过去24小时",
   "sessions": 1,
   "users": 1,
-  "activeMinutes": 13,
+  "activeMinutes": 20,
   "byChannel": {},
   "byDevice": {
    "PC": 1
   },
   "byCountry": {
-   "Seychelles": 1
+   "Singapore": 1
   },
   "bySource": {},
   "byBrowser": {
    "Chrome": 1
   },
   "byOS": {
-   "Linux": 1
+   "MacOSX": 1
   },
   "topPages": [
    {
     "url": "https://wswin.dpdns.org/",
     "visits": 1
+   },
+   {
+    "url": "https://wswin.dpdns.org/index.html",
+    "visits": 1
    }
   ],
-  "referrers": [],
+  "referrers": [
+   {
+    "url": "wswin.dpdns.org",
+    "sessions": 1
+   }
+  ],
   "issues": {
    "deadClicks": {
     "count": 0,
@@ -41,8 +50,8 @@
     "sessionsPct": 0
    },
    "quickbackClicks": {
-    "count": 0,
-    "sessionsPct": 0
+    "count": 2,
+    "sessionsPct": 100
    },
    "scriptErrors": {
     "count": 0,
@@ -52,30 +61,38 @@
     "count": 0,
     "sessionsPct": 0
    },
-   "avgScrollDepth": 9
+   "avgScrollDepth": 11.33
   },
   "pageDetails": [
    {
     "url": "https://wswin.dpdns.org/",
     "sessions": 1,
     "users": 1,
-    "activeTime": 13,
-    "scrollDepth": 9,
+    "activeTime": 14,
+    "scrollDepth": 18,
     "deadClicks": 0,
     "rageClicks": 0,
     "errorClicks": 0,
-    "quickbackClicks": 0,
+    "quickbackClicks": 1,
+    "scriptErrors": 0,
+    "excessiveScroll": 0
+   },
+   {
+    "url": "https://wswin.dpdns.org/index.html",
+    "sessions": 1,
+    "users": 1,
+    "activeTime": 5,
+    "scrollDepth": 8,
+    "deadClicks": 0,
+    "rageClicks": 0,
+    "errorClicks": 0,
+    "quickbackClicks": 1,
     "scriptErrors": 0,
     "excessiveScroll": 0
    }
   ]
  },
  "history": [
-  {
-   "date": "2026-11-28",
-   "sessions": 0,
-   "users": 0
-  },
   {
    "date": "2026-11-29",
    "sessions": 0,
@@ -218,6 +235,11 @@
   },
   {
    "date": "2026-12-27",
+   "sessions": 1,
+   "users": 1
+  },
+  {
+   "date": "2026-12-28",
    "sessions": 1,
    "users": 1
   }
