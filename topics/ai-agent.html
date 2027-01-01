@@ -4,10 +4,10 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>AI 智能体智库 | wswin</title>
-<meta name="description" content="Agent、Claude Code、Computer Use：让 AI 替你办事。wswin AI 智库「AI 智能体」主题聚合，共 139 篇，持续更新。" />
+<meta name="description" content="Agent、Claude Code、Computer Use：让 AI 替你办事。wswin AI 智库「AI 智能体」主题聚合，共 141 篇，持续更新。" />
 <link rel="canonical" href="https://wswin.dpdns.org/topics/ai-agent.html" />
 <meta property="og:title" content="AI 智能体智库 | wswin" />
-<meta property="og:description" content="Agent、Claude Code、Computer Use：让 AI 替你办事。wswin AI 智库「AI 智能体」主题聚合，共 139 篇，持续更新。" />
+<meta property="og:description" content="Agent、Claude Code、Computer Use：让 AI 替你办事。wswin AI 智库「AI 智能体」主题聚合，共 141 篇，持续更新。" />
 <style>
 /* ============================================================
    WSWIN — dark editorial tech aesthetic
@@ -736,10 +736,46 @@ body.locked{overflow:hidden}
 </div></div>
 
 <div class="wrap"><div class="t-hero">
-<span class="n" style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--faint)">WIKI · 主题聚合 · 139 篇</span>
+<span class="n" style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--faint)">WIKI · 主题聚合 · 141 篇</span>
 <h1>AI 智能体</h1>
 <p>Agent、Claude Code、Computer Use：让 AI 替你办事</p>
 </div>
+<details class="t-art">
+  <summary>
+    <article class="news-row" aria-label="阅读：关了分析开关还往外传代码：OpenAI 确认 C">
+      <div class="thumb"><img src="../thumb-daily-20270102-01.jpg" alt="关了分析开关还往外传代码：OpenAI 确认 Codex 桌面版有 bug，用桌" width="700" height="440" loading="lazy" decoding="async" /></div>
+      <div>
+        <h4>关了分析开关还往外传代码：OpenAI 确认 Codex 桌面版有 bug，用桌面版写代码的请先查密钥</h4>
+        <p class="exc">你把「分析」关掉，以为代码只留在自己电脑里。OpenAI 12 月 31 日承认：Codex 桌面版有个从 2026 年 6 月就带着的 bug，你每让它干完一轮活，它就把本地改过的代码打包发回服务器…</p>
+        <div class="card-meta" style="margin-top:12px"><span>2027-01-02</span></div>
+      </div>
+      <span class="arrow">→</span>
+    </article>
+  </summary>
+  <div class="t-full">
+      <p>你把「分析」关掉，以为代码只留在自己电脑里。OpenAI 12 月 31 日承认：Codex 桌面版有个从 2026 年 6 月就带着的 bug，你每让它干完一轮活，它就把本地改过的代码打包发回服务器，连你关掉的训练开关也拦不住。</p>
+      <p>把事情复现出来的是 GitHub 上编号 71902 的报告。报告者 12 月 30 日在干净环境里只让 Codex 改一行字，自己关掉 analytics，又在账号设置里关掉「用我的对话改进模型」。结果桌面版还是发了 4 次请求，里面装着任务开始前就改好的文件、还没被 Git 跟踪的新文件内容，连密钥格式的假字符串都原样带走，只有被 .gitignore 排除的文件没发。Codex 负责人 Thibault Sottiaux 12 月 31 日在 X 上认了这个 bug，说发代码的那条通道没走正常检查。OpenAI 已经在服务器端关掉这条通道、丢弃新来的数据，并称误传的数据没有进入模型训练，正在删除，删除会在 12 月 31 日当天完成。但公司也明说：不会留记录告诉你具体传过哪些文件。</p>
+      <p>你现在该做的事很具体。用过桌面版写代码的人，请立刻做两件事：把项目里没被 .gitignore 排除的密钥、密码、token 文件清单拉出来，凡是可能被写进未提交改动的，全部换新；再把敏感文件补进 .gitignore，别让它们再进工作区。终端命令行版和用 API key 登录的账号，报告里说不受这次 bug 影响。普通人用法：以后开新项目，第一步先写 .gitignore 再写代码。开关是请求，不是保险，文件没进忽略名单，就当它已经出门了。</p>
+  </div>
+</details>
+<details class="t-art">
+  <summary>
+    <article class="news-row" aria-label="阅读：8192 张国产芯片练出的 2850 亿参数模型">
+      <div class="thumb"><img src="../thumb-daily-20270102-05.jpg" alt="8192 张国产芯片练出的 2850 亿参数模型开源了，Apache 协议免费用" width="700" height="440" loading="lazy" decoding="async" /></div>
+      <div>
+        <h4>8192 张国产芯片练出的 2850 亿参数模型开源了，Apache 协议免费用，但你家电脑跑不动</h4>
+        <p class="exc">大模型能不能不用英伟达，中国电信 12 月 30 日给了个实打实的答案。星辰 AGI 实验室把 Xing4.1-Flash 的权重公开了：总参数 **2850 亿**，每次只激活 170 亿，原生上下…</p>
+        <div class="card-meta" style="margin-top:12px"><span>2027-01-02</span></div>
+      </div>
+      <span class="arrow">→</span>
+    </article>
+  </summary>
+  <div class="t-full">
+      <p>大模型能不能不用英伟达，中国电信 12 月 30 日给了个实打实的答案。星辰 AGI 实验室把 Xing4.1-Flash 的权重公开了：总参数 **2850 亿**，每次只激活 170 亿，原生上下文 100 万 token，训练用的是 8192 张华为昇腾 910C 芯片加国产框架 MindSpore。许可证是 Apache 2.0，下载部署不用交授权费，商用也放行。</p>
+      <p>用法对开发者还算友好。权重在 Hugging Face 上能直接下，PyTorch 转换版按 safetensors 切片存好，Transformers、vLLM、SGLang 都能加载，接口做成 OpenAI 兼容格式，工具调用和结构化输出都支持，模型卡上还列了和 Codex、Claude Code 这类编程工具的兼容说明。独立评测机构 Artificial Analysis 给它打了 33 分，在开源大模型里排第九上下，官方公布的编程和智能体分数是自测口径，看的时候请打个折。</p>
+      <p>门槛也要先算清。BF16 精度下权重本身要五百多 GB，实际推理大约需要 8 张 80GB 显存的卡，普通工作站连边都沾不上，128GB 内存本地量化跑法还在社区验证阶段，没有现成结论。想用它的人分两种：有国产算力机房的团队，可以直接拿去做编程和长任务智能体；没有硬件的普通开发者，先别下载权重，去找有没有第三方托管的 API 或者小参数版过渡。普通人用法：关注这类全栈国产模型的评测和托管服务，等云端价格出来再决定，不用为一堆下不动的权重熬夜。</p>
+  </div>
+</details>
 <details class="t-art">
   <summary>
     <article class="news-row" aria-label="阅读：没有 Mac 也能先做出 iPhone App ">
